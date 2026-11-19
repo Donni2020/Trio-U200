@@ -26,6 +26,9 @@ enum WatchMessageKeys {
     static let cancelOverride = "cancelOverride"
     static let activateOverride = "activateOverride"
 
+    // Workout Keys: "started" or "ended", with `date`
+    static let workout = "workout"
+
     // Temp Target Keys
     static let cancelTempTarget = "cancelTempTarget"
     static let activateTempTarget = "activateTempTarget"
@@ -41,6 +44,8 @@ enum WatchMessageKeys {
     static let glucoseValues = "glucoseValues"
     static let minYAxisValue = "minYAxisValue"
     static let maxYAxisValue = "maxYAxisValue"
+    static let lowGlucose = "lowGlucose"
+    static let highGlucose = "highGlucose"
     static let overridePresets = "overridePresets"
     static let tempTargetPresets = "tempTargetPresets"
 
