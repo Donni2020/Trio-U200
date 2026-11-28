@@ -4159,7 +4159,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "IE/h"
+            "value" : " IE/h"
           }
         },
         "es" : {
@@ -6002,6 +6002,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "·"
+          }
+        }
+      }
+    },
+    "\"%@\" was saved." : {
+      "comment" : "Profile snapshot alert",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ wurde gespeichert."
           }
         }
       }
@@ -9234,6 +9245,38 @@
         }
       }
     },
+    "%@ → %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ → %2$@"
+          }
+        }
+      }
+    },
+    "%@ active" : {
+      "comment" : "Accessibility: FCL badge",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ aktiv"
+          }
+        }
+      }
+    },
+    "%@ active, adjusted" : {
+      "comment" : "Accessibility: FCL badge",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ aktiv, angepasst"
+          }
+        }
+      }
+    },
     "%@ and %lld g fat" : {
       "comment" : "The text to be displayed when fat is > 0 for the Add Carbs shortcut",
       "localizations" : {
@@ -10883,6 +10926,17 @@
         }
       }
     },
+    "%@ U extra within 3 hours, from your highest basal rate." : {
+      "comment" : "autoISF budget mini hint",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ IE extra in 3 Stunden, aus deiner höchsten Basalrate."
+          }
+        }
+      }
+    },
     "%@-%@" : {
       "localizations" : {
         "bg" : {
@@ -11151,6 +11205,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$@: %2$@"
+          }
+        }
+      }
+    },
+    "%@: %@ g without a meal bolus" : {
+      "comment" : "Meal recall: earlier meal without bolus",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: %@ g ohne Mahlzeitenbolus"
+          }
+        }
+      }
+    },
+    "%@: %@ U meal bolus for %@ g" : {
+      "comment" : "Meal recall: date, bolus and carbs of the earlier meal",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: %@ IE Mahlzeitenbolus für %@ g"
           }
         }
       }
@@ -13759,6 +13835,9 @@
         }
       }
     },
+    "%lld kcal" : {
+
+    },
     "%lld m" : {
       "localizations" : {
         "bg" : {
@@ -13885,6 +13964,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld m"
+          }
+        }
+      }
+    },
+    "%lld meals, %lld without carb entry" : {
+      "comment" : "Tuning meals",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Mahlzeiten, %lld ohne KH-Eintrag"
           }
         }
       }
@@ -15087,6 +15177,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "• 數值越低代表你對胰島素的敏感度較低（也就是胰島素阻抗較高）。"
+          }
+        }
+      }
+    },
+    "• a manual bolus of at least the minimum bolus\n• a temporary target equal to the B30 target\n• glucose below the upper limit and its rise below the upper delta" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• ein manueller Bolus von mindestens dem Mindestbolus\n• ein temporäres Ziel gleich dem B30-Ziel\n• Zucker unter der Obergrenze und Anstieg unter dem oberen Delta"
           }
         }
       }
@@ -23185,6 +23285,16 @@
         }
       }
     },
+    "0 keeps the fixed SMB delivery ratio." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "0 behält den festen SMB-Abgabeanteil."
+          }
+        }
+      }
+    },
     "0 U/hr" : {
       "comment" : "when 0 U/hr",
       "extractionState" : "manual",
@@ -27542,6 +27652,16 @@
         }
       }
     },
+    "100 % turns the threshold off." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100 % schaltet die Schwelle aus."
+          }
+        }
+      }
+    },
     "100% is full effect:" : {
       "localizations" : {
         "bg" : {
@@ -28732,6 +28852,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "較低的數值使這些變化更平滑，達到更大的穩定性。"
+          }
+        }
+      }
+    },
+    "A manual temp basal set in the Medtrum screens is in pump units as well: 1 U/h there delivers 2 U/h of insulin." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine manuelle temporäre Basalrate in den Medtrum-Ansichten ist ebenfalls in Pumpeneinheiten: 1 IE/h dort gibt 2 IE/h Insulin ab."
           }
         }
       }
@@ -30085,6 +30215,16 @@
         }
       }
     },
+    "Above 0 the SMB delivery ratio rises from SMB Ratio Min at target to SMB Ratio Max at target + this range." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über 0 steigt der SMB-Abgabeanteil von SMB-Anteil Min am Ziel bis SMB-Anteil Max bei Ziel + diesem Bereich."
+          }
+        }
+      }
+    },
     "Above 180 / Above 250" : {
       "localizations" : {
         "de" : {
@@ -30228,6 +30368,46 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "高於範圍"
+          }
+        }
+      }
+    },
+    "acce-ISF: a parabola is fitted to the recent glucose values. Only a good fit (R² ≥ 0.9) counts: speeding up strengthens the ISF, slowing down weakens it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "acce-ISF: an die letzten Zuckerwerte wird eine Parabel angepasst. Nur eine gute Anpassung (R² ≥ 0,9) zählt: Beschleunigung verstärkt den ISF, Abbremsen schwächt ihn ab."
+          }
+        }
+      }
+    },
+    "Acceleration 0.2 · Brake 0.1 · Post-meal 0.02 · SMB ratio 70 % · iobTH 60 % · SMB size × 2.5" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beschleunigung 0,2 · Abbremsen 0,1 · Nach dem Essen 0,02 · SMB-Anteil 70 % · iobTH 60 % · SMB-Größe × 2,5"
+          }
+        }
+      }
+    },
+    "Acceleration 0.05 · Brake 0.025 · Post-meal 0.005 · SMB ratio 60 % · iobTH 50 % · SMB size × 2" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beschleunigung 0,05 · Abbremsen 0,025 · Nach dem Essen 0,005 · SMB-Anteil 60 % · iobTH 50 % · SMB-Größe × 2"
+          }
+        }
+      }
+    },
+    "Acceleration Weight" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gewicht der Beschleunigung"
           }
         }
       }
@@ -30493,6 +30673,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "啟用覆蓋"
+          }
+        }
+      }
+    },
+    "Activate autoISF" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF aktivieren"
+          }
+        }
+      }
+    },
+    "Activate B30" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "B30 aktivieren"
           }
         }
       }
@@ -31305,6 +31505,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "活躍時間"
+          }
+        }
+      }
+    },
+    "Adapt the ISF to how high glucose is, how fast it rises and how long it stays high." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passt den ISF daran an, wie hoch der Zucker ist, wie schnell er steigt und wie lange er hoch bleibt."
           }
         }
       }
@@ -32362,6 +32572,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "為慢速吸收的餐點新增並設定注射選項。"
+          }
+        }
+      }
+    },
+    "Add Another Photo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiteres Foto hinzufügen"
           }
         }
       }
@@ -38215,6 +38435,16 @@
         }
       }
     },
+    "Adjust Basal Rates?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basalraten anpassen?"
+          }
+        }
+      }
+    },
     "Adjust Dynamic ISF constant" : {
       "comment" : "Headline \"Adjust Dynamic ISF constant\"Adjust Dynamic ISF constantHeadline \"Adjust Dynamic ISF constant\"",
       "extractionState" : "manual",
@@ -40090,6 +40320,16 @@
         }
       }
     },
+    "After Workout" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach dem Workout"
+          }
+        }
+      }
+    },
     "Agree and continue" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -40299,6 +40539,9 @@
           }
         }
       }
+    },
+    "aISF" : {
+
     },
     "Alarm" : {
       "comment" : "Name of a critical-alarm sound file.",
@@ -41895,6 +42138,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "所有其他的「進階設定」已被重設。"
+          }
+        }
+      }
+    },
+    "All Day" : {
+      "comment" : "Tuning ISF row",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ganzer Tag"
           }
         }
       }
@@ -46587,6 +46841,16 @@
         }
       }
     },
+    "Also back to the defaults: SMB delivery ratio 50 %, SMB always and with high target off, UAM off, 30 SMB/UAM minutes, SMB every 3 min, autosens 0.7–1.2, high target raises sensitivity off. autoISF stays on; Max IOB and the safety multipliers stay as they are." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ebenfalls zurück auf Standard: SMB-Abgabeanteil 50 %, SMB immer und mit hohem Ziel aus, UAM aus, 30 SMB/UAM-Minuten, SMB alle 3 min, Autosens 0,7–1,2, hohes Ziel erhöht Empfindlichkeit aus. autoISF bleibt an; Max IOB und die Safety Multiplier bleiben unverändert."
+          }
+        }
+      }
+    },
     "Also Inversely Change" : {
       "localizations" : {
         "bg" : {
@@ -48582,6 +48846,16 @@
     "Amy" : {
       "comment" : "Name of a spoken alert voice.",
       "isCommentAutoGenerated" : true
+    },
+    "An even temporary target below 100 mg/dL allows SMBs at full delivery ratio." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein gerades temporäres Ziel unter 100 mg/dl erlaubt SMBs mit vollem Abgabeanteil."
+          }
+        }
+      }
     },
     "An extended bolus is already running." : {
       "localizations" : {
@@ -50906,6 +51180,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Apple 健康整合"
+          }
+        }
+      }
+    },
+    "Apple Health is not available on this watch." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Health ist auf dieser Watch nicht verfügbar."
           }
         }
       }
@@ -53935,6 +54219,16 @@
         }
       }
     },
+    "auto" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "auto"
+          }
+        }
+      }
+    },
     "Auto-sensitivity (Autosens) adjusts insulin delivery based on observed sensitivity or resistance." : {
       "localizations" : {
         "bg" : {
@@ -54061,6 +54355,185 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "自動敏感度 (Autosens) 根據觀察到的敏感度或抵抗力調整胰島素的輸送。"
+          }
+        }
+      }
+    },
+    "autoISF" : {
+
+    },
+    "autoISF and Dynamic ISF exclude each other. Autosens keeps working alongside autoISF." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF und dynamischer ISF schließen sich gegenseitig aus. Autosens arbeitet neben autoISF weiter."
+          }
+        }
+      }
+    },
+    "autoISF Insulin Budget" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF-Insulinbudget"
+          }
+        }
+      }
+    },
+    "autoISF is on. Choosing a Dynamic ISF formula turns autoISF off." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF ist an. Wenn du eine Formel für den dynamischen ISF wählst, wird autoISF ausgeschaltet."
+          }
+        }
+      }
+    },
+    "autoISF leaves the ISF unchanged" : {
+      "comment" : "Accessibility: autoISF",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF lässt den ISF unverändert"
+          }
+        }
+      }
+    },
+    "autoISF lowers the ISF by %d percent" : {
+      "comment" : "Accessibility: autoISF",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF senkt den ISF um %d Prozent ab"
+          }
+        }
+      }
+    },
+    "autoISF Max" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF Max"
+          }
+        }
+      }
+    },
+    "autoISF Min" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF Min"
+          }
+        }
+      }
+    },
+    "autoISF Off With Exercise" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF aus bei Sport"
+          }
+        }
+      }
+    },
+    "autoISF often reaches autoISF Max: a higher weight would not add more. Check autoISF Max first." : {
+      "comment" : "Tuning verdict",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF erreicht oft autoISF Max: Ein höheres Gewicht brächte nichts mehr. Prüfe zuerst autoISF Max."
+          }
+        }
+      }
+    },
+    "autoISF raises the ISF by %d percent" : {
+      "comment" : "Accessibility: autoISF",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF hebt den ISF um %d Prozent an"
+          }
+        }
+      }
+    },
+    "autoISF SMB" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF SMB"
+          }
+        }
+      }
+    },
+    "autoISF Standard" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF Standard"
+          }
+        }
+      }
+    },
+    "autoISF Standard restores the values of a fresh OpenTrio installation. The FCL sets come from the FCL e-book (sections 2 and 4): Moderate uses its starting values for the weights, Aggressive the values it reports from experienced users. They also set SMB, UAM, SMB minutes and autosens. Max IOB and the safety multipliers stay as they are. Starting values only: tune them to your own data." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF Standard stellt die Werte einer frischen OpenTrio-Installation wieder her. Die FCL-Sätze stammen aus dem FCL-E-Book (Kapitel 2 und 4): Moderat nutzt dessen Startwerte für die Gewichte, Aggressiv die Werte, die es von erfahrenen Nutzern nennt. Sie setzen auch SMB, UAM, SMB-Minuten und Autosens. Max IOB und die Safety Multiplier bleiben unverändert. Nur Startwerte: stimme sie auf deine eigenen Daten ab."
+          }
+        }
+      }
+    },
+    "autoISF strengthens your ISF when glucose is above target and keeps rising or stays high, and weakens it below target. The factors below decide how much; the strongest one wins and is kept within autoISF Min and autoISF Max." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF verstärkt deinen ISF, wenn der Zucker über dem Ziel liegt und weiter steigt oder hoch bleibt, und schwächt ihn unter dem Ziel ab. Wie stark, bestimmen die Faktoren unten; der stärkste gewinnt und bleibt innerhalb von autoISF Min und autoISF Max."
+          }
+        }
+      }
+    },
+    "autoISF Weights" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF-Gewichte"
+          }
+        }
+      }
+    },
+    "autoISF: next step" : {
+      "comment" : "Tuning summary",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF: nächster Schritt"
+          }
+        }
+      }
+    },
+    "autoISF: no change" : {
+      "comment" : "Tuning summary",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autoISF: keine Änderung"
           }
         }
       }
@@ -58042,6 +58515,96 @@
         }
       }
     },
+    "B30 (from AIMI) raises the basal for a while after a manual bolus, to fill the insulin depot before the meal. It starts only when all of this is true:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "B30 (aus AIMI) erhöht nach einem manuellen Bolus eine Zeit lang die Basal, um das Insulindepot vor der Mahlzeit zu füllen. Es startet nur, wenn alles davon zutrifft:"
+          }
+        }
+      }
+    },
+    "B30 Basal Factor" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "B30 Basalfaktor"
+          }
+        }
+      }
+    },
+    "B30 Duration" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "B30 Dauer"
+          }
+        }
+      }
+    },
+    "B30 Minimum Bolus" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "B30 Mindestbolus"
+          }
+        }
+      }
+    },
+    "B30 stops at or above this glucose." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "B30 stoppt ab diesem Zuckerwert."
+          }
+        }
+      }
+    },
+    "B30 stops when glucose rises faster per 5 minutes." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "B30 stoppt, wenn der Zucker pro 5 Minuten schneller steigt."
+          }
+        }
+      }
+    },
+    "B30 Target" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "B30 Ziel"
+          }
+        }
+      }
+    },
+    "B30 Upper Delta" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "B30 oberes Delta"
+          }
+        }
+      }
+    },
+    "B30 Upper Glucose Limit" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "B30 Zucker-Obergrenze"
+          }
+        }
+      }
+    },
     "Back" : {
       "localizations" : {
         "bg" : {
@@ -59933,6 +60496,17 @@
         }
       }
     },
+    "Basal %@ U/day" : {
+      "comment" : "Profile summary",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basal %@ IE/Tag"
+          }
+        }
+      }
+    },
     "Basal Delivered" : {
       "comment" : "PDF table",
       "localizations" : {
@@ -61200,6 +61774,28 @@
         }
       }
     },
+    "Basal rates, ISF and carb ratios must all be set before the profile can be saved." : {
+      "comment" : "Profile snapshot error",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basalraten, ISF und Kohlenhydratfaktoren müssen festgelegt sein, bevor das Profil gespeichert werden kann."
+          }
+        }
+      }
+    },
+    "Basal rates, ISF and carb ratios of \"%@\" are active again. The basal rates were sent to the pump. The previous profile is listed as \"Before Restore\"." : {
+      "comment" : "Profile snapshot alert",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basalraten, ISF und Kohlenhydratfaktoren von „%@“ sind wieder aktiv. Die Basalraten wurden an die Pumpe gesendet. Das vorherige Profil steht als „Vor Wiederherstellung“ in der Liste."
+          }
+        }
+      }
+    },
     "Basal rates, ISF, carb ratios, glucose targets" : {
       "comment" : "Backup section detail",
       "localizations" : {
@@ -62273,6 +62869,28 @@
         }
       }
     },
+    "Before Restore" : {
+      "comment" : "Name of the profile saved before restoring another",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vor Wiederherstellung"
+          }
+        }
+      }
+    },
+    "Before U%lld" : {
+      "comment" : "Name of the profile saved before rounding basal rates for a concentration",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vor U%lld"
+          }
+        }
+      }
+    },
     "Before you begin…" : {
       "localizations" : {
         "bg" : {
@@ -63206,6 +63824,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "測試版(TestFlight)過期"
+          }
+        }
+      }
+    },
+    "bg-ISF: from 20 mg/dL (1.1 mmol/L) above target a curve rises with glucose and reaches 0.7 at 90 mg/dL (5 mmol/L) above target. This weight scales the curve: 0.3 gives a factor of 1.21 there. 0 turns it off." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bg-ISF: ab 20 mg/dl (1,1 mmol/l) über dem Ziel steigt eine Kurve mit dem Zucker an und erreicht bei 90 mg/dl (5 mmol/l) über dem Ziel 0,7. Dieses Gewicht skaliert die Kurve: 0,3 ergibt dort einen Faktor von 1,21. 0 schaltet es aus."
           }
         }
       }
@@ -68919,6 +69547,26 @@
         }
       }
     },
+    "Boost basal after a meal bolus with an eating soon target." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boost-Basal nach einem Mahlzeitenbolus mit Bald-essen-Ziel."
+          }
+        }
+      }
+    },
+    "Both: autoISF max 2.0 / min 0.3, duration 0.2, glucose-level weights 0, even/odd target on, SMB always and with high target on, UAM on, 120 SMB/UAM minutes, SMB every 3 min, autosens 1.0 (off), high target raises sensitivity on." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beide: autoISF Max 2,0 / Min 0,3, Dauer 0,2, Gewichte über/unter dem Ziel 0, gerades/ungerades Ziel an, SMB immer und mit hohem Ziel an, UAM an, 120 SMB/UAM-Minuten, SMB alle 3 min, Autosens 1,0 (aus), hohes Ziel erhöht Empfindlichkeit an."
+          }
+        }
+      }
+    },
     "Bottom" : {
 
     },
@@ -69186,6 +69834,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "下限值"
+          }
+        }
+      }
+    },
+    "Brake Weight" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gewicht des Abbremsens"
           }
         }
       }
@@ -69584,6 +70242,16 @@
     "Bryce" : {
       "comment" : "Name of a spoken alert voice.",
       "isCommentAutoGenerated" : true
+    },
+    "Budget in Hours of Basal" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Budget in Stunden Basal"
+          }
+        }
+      }
     },
     "Build Number" : {
       "localizations" : {
@@ -72953,6 +73621,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無法啟用此設定"
+          }
+        }
+      }
+    },
+    "Caps the extra insulin autoISF gives beyond plain oref in 3 hours." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Begrenzt das Zusatzinsulin, das autoISF in 3 Stunden über reines oref hinaus gibt."
           }
         }
       }
@@ -78161,6 +78839,17 @@
         }
       }
     },
+    "Change %@?" : {
+      "comment" : "Tuning confirmation",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ändern?"
+          }
+        }
+      }
+    },
     "Change CR" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -78994,6 +79683,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "變更最大 SMB 分鐘"
+          }
+        }
+      }
+    },
+    "Change one thing at a time if you can, and watch the effect for a few days." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ändere möglichst nur eine Sache auf einmal und beobachte die Wirkung ein paar Tage lang."
           }
         }
       }
@@ -92250,6 +92949,17 @@
         }
       }
     },
+    "CR %@ g/U" : {
+      "comment" : "Profile summary",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "KH-Faktor %@ g/IE"
+          }
+        }
+      }
+    },
     "Crash reporting and anonymous usage telemetry are enabled by default. Use the diagnostics-sharing chooser above to opt out: pick \"Crash Reports Only\" to keep crash reporting but disable telemetry, or \"Disable Sharing\" to turn off both. Changes take effect immediately." : {
       "comment" : "A description of the user's ability to opt out of sharing app usage data.",
       "localizations" : {
@@ -93323,6 +94033,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "當前演算法推理"
+          }
+        }
+      }
+    },
+    "Current basal × this factor, at most the max safe basal." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktuelle Basal × diesem Faktor, höchstens die maximale sichere Basal."
           }
         }
       }
@@ -95597,6 +96317,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "CV"
+          }
+        }
+      }
+    },
+    "Cycling" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Radfahren"
           }
         }
       }
@@ -100919,6 +101649,26 @@
         }
       }
     },
+    "Default: 0" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 0"
+          }
+        }
+      }
+    },
+    "Default: 0 (off)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 0 (aus)"
+          }
+        }
+      }
+    },
     "Default: 0 units" : {
       "localizations" : {
         "bg" : {
@@ -101045,6 +101795,130 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "預設：0 單位"
+          }
+        }
+      }
+    },
+    "Default: 0.2" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 0,2"
+          }
+        }
+      }
+    },
+    "Default: 0.02" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 0,02"
+          }
+        }
+      }
+    },
+    "Default: 0.3" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 0,3"
+          }
+        }
+      }
+    },
+    "Default: 0.05" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 0,05"
+          }
+        }
+      }
+    },
+    "Default: 0.005" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 0,005"
+          }
+        }
+      }
+    },
+    "Default: 0.6" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 0,6"
+          }
+        }
+      }
+    },
+    "Default: 0.7" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 0,7"
+          }
+        }
+      }
+    },
+    "Default: 0.15" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 0,15"
+          }
+        }
+      }
+    },
+    "Default: 0.025" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 0,025"
+          }
+        }
+      }
+    },
+    "Default: 1 (off)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 1 (aus)"
+          }
+        }
+      }
+    },
+    "Default: 1 U" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 1 IE"
+          }
+        }
+      }
+    },
+    "Default: 1.5" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 1,5"
           }
         }
       }
@@ -101179,6 +102053,16 @@
         }
       }
     },
+    "Default: 3 hours" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 3 Stunden"
+          }
+        }
+      }
+    },
     "Default: 3 min" : {
       "localizations" : {
         "bg" : {
@@ -101309,6 +102193,16 @@
         }
       }
     },
+    "Default: 5" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 5"
+          }
+        }
+      }
+    },
     "Default: 6 hours" : {
       "localizations" : {
         "bg" : {
@@ -101435,6 +102329,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "預設：6 小時"
+          }
+        }
+      }
+    },
+    "Default: 8 mg/dL (0.4 mmol/L)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 8 mg/dl (0,4 mmol/l)"
           }
         }
       }
@@ -101829,6 +102733,16 @@
         }
       }
     },
+    "Default: 30 min" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 30 min"
+          }
+        }
+      }
+    },
     "Default: 30 minutes" : {
       "localizations" : {
         "bg" : {
@@ -101959,6 +102873,16 @@
         }
       }
     },
+    "Default: 35 mg/dL (1.9 mmol/L) per hour" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 35 mg/dL (1,9 mmol/L) pro Stunde"
+          }
+        }
+      }
+    },
     "Default: 35%" : {
       "localizations" : {
         "bg" : {
@@ -102085,6 +103009,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "預設：35%"
+          }
+        }
+      }
+    },
+    "Default: 50 %" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 50 %"
           }
         }
       }
@@ -102479,6 +103413,16 @@
         }
       }
     },
+    "Default: 80 %" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 80 %"
+          }
+        }
+      }
+    },
     "Default: 80%" : {
       "localizations" : {
         "bg" : {
@@ -102735,6 +103679,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "預設：90 克"
+          }
+        }
+      }
+    },
+    "Default: 90 mg/dL (5.0 mmol/L)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 90 mg/dl (5,0 mmol/l)"
+          }
+        }
+      }
+    },
+    "Default: 100 % (off)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 100 % (aus)"
           }
         }
       }
@@ -103125,6 +104089,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "預設：120%"
+          }
+        }
+      }
+    },
+    "Default: 130 mg/dL (7.2 mmol/L)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 130 mg/dl (7,2 mmol/l)"
           }
         }
       }
@@ -103782,6 +104756,16 @@
     "Default: Large" : {
 
     },
+    "Default: Off" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: Aus"
+          }
+        }
+      }
+    },
     "Default: OFF" : {
       "localizations" : {
         "bg" : {
@@ -103908,6 +104892,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "預設：關閉"
+          }
+        }
+      }
+    },
+    "Default: On" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: An"
           }
         }
       }
@@ -112162,6 +113156,28 @@
         }
       }
     },
+    "Different amount of carbs today (%@ g): compare with the recommendation." : {
+      "comment" : "Meal recall",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heute andere KH-Menge (%@ g): mit der Empfehlung vergleichen."
+          }
+        }
+      }
+    },
+    "Differs from the profile in use: %@" : {
+      "comment" : "Profile snapshot comparison",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abweichend vom aktuellen Profil: %@"
+          }
+        }
+      }
+    },
     "Dings" : {
       "comment" : "Name of a sound file.",
       "localizations" : {
@@ -120025,6 +121041,16 @@
         }
       }
     },
+    "dura-ISF: when glucose stays within 5 % of its average for at least 10 minutes above target, the factor grows with time and with the distance to target." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "dura-ISF: bleibt der Zucker mindestens 10 Minuten über dem Ziel innerhalb von 5 % seines Durchschnitts, wächst der Faktor mit der Zeit und mit dem Abstand zum Ziel."
+          }
+        }
+      }
+    },
     "Duration" : {
       "comment" : "Duration of target temp or temp basalMedian loop interval",
       "localizations" : {
@@ -120294,6 +121320,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Insulinwirkdauer %@ h liegt außerhalb von %@–%@ h."
+          }
+        }
+      }
+    },
+    "Duration Weight" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gewicht der Dauer"
+          }
+        }
+      }
+    },
+    "During Workout" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Während des Workouts"
           }
         }
       }
@@ -120954,6 +122000,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dynamischer ISF ist eingeschaltet: Sein Faktor hängt auch vom Glukosewert und der Tagesgesamtdosis ab. Die Faktoren sind deshalb ein Hinweis, keine Messung."
+          }
+        }
+      }
+    },
+    "Dynamic ISF is on. Turning on autoISF turns Dynamic ISF off." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dynamischer ISF ist an. Wenn du autoISF einschaltest, wird der dynamische ISF ausgeschaltet."
           }
         }
       }
@@ -123498,6 +124554,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "編輯臨時目標"
+          }
+        }
+      }
+    },
+    "Effect of glucose slowing down or turning." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wirkung, wenn der Zucker abbremst oder dreht."
+          }
+        }
+      }
+    },
+    "Effect of glucose speeding up away from target." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wirkung, wenn der Zucker sich beschleunigt vom Ziel entfernt."
           }
         }
       }
@@ -132015,6 +133091,16 @@
         }
       }
     },
+    "End Workout" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Workout beenden"
+          }
+        }
+      }
+    },
     "Endpoint" : {
       "localizations" : {
         "bg" : {
@@ -134528,6 +135614,16 @@
         }
       }
     },
+    "Estimate (Sum of %lld Photos)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schätzung (Summe aus %lld Fotos)"
+          }
+        }
+      }
+    },
     "Estimate from Photo" : {
       "localizations" : {
         "de" : {
@@ -134820,6 +135916,27 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "即使您是更新用戶，也會逐步引導您完成演算法設定的配置。"
+          }
+        }
+      }
+    },
+    "Even target allows SMBs, odd target blocks them." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein gerades Ziel erlaubt SMBs, ein ungerades sperrt sie."
+          }
+        }
+      }
+    },
+    "Evening (16–5)" : {
+      "comment" : "Tuning meal time",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abend (16–5)"
           }
         }
       }
@@ -135659,6 +136776,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Every 7 days OpenTrio saves all settings as a file. The last 5 automatic backups are kept. The check runs with every loop cycle, so it also works while OpenTrio is in the background."
+          }
+        }
+      }
+    },
+    "Every loop compares how fast glucose falls with what the insulin on board explains (the BGI in the loop status). When glucose falls faster than that by more than the limit below, over the last 5 minutes and over about 15 minutes, OpenTrio sets a zero temp basal for 30 minutes and gives no SMB." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeder Loop vergleicht, wie schnell die Glukose fällt, mit dem, was das aktive Insulin erklärt (BGI im Loop-Status). Fällt sie über die letzten 5 und etwa 15 Minuten um mehr als die Grenze unten schneller, setzt OpenTrio für 30 Minuten eine Null-Basalrate und gibt keinen SMB."
+          }
+        }
+      }
+    },
+    "Every loop OpenTrio also calculates what plain oref, without autoISF, would do, and keeps a record of both. The difference over the last 3 hours is the extra insulin autoISF gave, B30 included." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bei jedem Loop berechnet OpenTrio zusätzlich, was reines oref ohne autoISF tun würde, und protokolliert beides. Die Differenz der letzten 3 Stunden ist das Zusatzinsulin, das autoISF gegeben hat, B30 eingeschlossen."
           }
         }
       }
@@ -141110,6 +142247,28 @@
         }
       }
     },
+    "Falling Guard" : {
+      "comment" : "Falling Guard",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abfall-Wächter"
+          }
+        }
+      }
+    },
+    "Falling Guard Limit" : {
+      "comment" : "Falling Guard Limit",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grenze Abfall-Wächter"
+          }
+        }
+      }
+    },
     "falling quickly" : {
       "comment" : "Accessibility: glucose trend",
       "localizations" : {
@@ -142886,6 +144045,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fett/Eiweiß fast ohne KH"
+          }
+        }
+      }
+    },
+    "FCL Starting Values Aggressive" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FCL-Startwerte Aggressiv"
+          }
+        }
+      }
+    },
+    "FCL Starting Values Moderate" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FCL-Startwerte Moderat"
           }
         }
       }
@@ -144986,6 +146165,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "韌體"
+          }
+        }
+      }
+    },
+    "fits" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "passt"
           }
         }
       }
@@ -149259,6 +150448,47 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ab %@"
+          }
+        }
+      }
+    },
+    "From meals of at least 20 g without further carbs in the 4 hours after: carbs divided by the insulin the meal needed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus Mahlzeiten ab 20 g ohne weitere KH in den 4 Stunden danach: Kohlenhydrate geteilt durch das Insulin, das die Mahlzeit gebraucht hat."
+          }
+        }
+      }
+    },
+    "From the last %lld days of glucose, insulin and carbs. A time block needs data on at least %lld days." : {
+      "comment" : "Tuning intro",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus Glukose, Insulin und KH der letzten %lld Tage. Ein Zeitblock braucht Daten an mindestens %lld Tagen."
+          }
+        }
+      }
+    },
+    "From times without carbs and meal boluses." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus Zeiten ohne KH und ohne Mahlzeitenbolus."
+          }
+        }
+      }
+    },
+    "From times without carbs in which extra insulin brought high glucose down. One factor for the whole day." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus Zeiten ohne KH, in denen zusätzliches Insulin einen hohen Wert gesenkt hat. Ein Faktor für den ganzen Tag."
           }
         }
       }
@@ -155329,6 +156559,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "葡萄糖通知可見性"
+          }
+        }
+      }
+    },
+    "Glucose often stays high for long after meals." : {
+      "comment" : "Tuning verdict",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Glukose bleibt nach Mahlzeiten oft lange hoch."
           }
         }
       }
@@ -162984,6 +164225,17 @@
         }
       }
     },
+    "High peaks: %lld · late lows: %lld · long highs: %lld" : {
+      "comment" : "Tuning meals",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hohe Spitzen: %lld · späte Hypos: %lld · lange Hochs: %lld"
+          }
+        }
+      }
+    },
     "High target" : {
       "comment" : "Upper target",
       "extractionState" : "manual",
@@ -163640,6 +164892,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "高警示!"
+          }
+        }
+      }
+    },
+    "Higher values strengthen the ISF more while glucose speeds up away from target." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Höhere Werte verstärken den ISF mehr, solange sich der Zucker beschleunigt vom Ziel entfernt."
+          }
+        }
+      }
+    },
+    "Higher values weaken the ISF more while glucose slows down, and when the curve predicts glucose below target within 30 minutes." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Höhere Werte schwächen den ISF mehr ab, solange der Zucker abbremst, und wenn die Kurve innerhalb von 30 Minuten Zucker unter dem Ziel vorhersagt."
+          }
+        }
+      }
+    },
+    "Hiking" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wandern"
           }
         }
       }
@@ -165380,6 +166662,17 @@
         }
       }
     },
+    "How it went is unclear (next meal too soon or no glucose data)." : {
+      "comment" : "Meal recall outcome",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verlauf danach unklar (nächste Mahlzeit zu früh oder keine Glukosedaten)."
+          }
+        }
+      }
+    },
     "How it Works" : {
       "localizations" : {
         "bg" : {
@@ -165897,6 +167190,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "蛋白質多少公克？"
+          }
+        }
+      }
+    },
+    "How strongly glucose above target strengthens the ISF." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie stark Zucker über dem Ziel den ISF verstärkt."
+          }
+        }
+      }
+    },
+    "How strongly glucose below target weakens the ISF." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie stark Zucker unter dem Ziel den ISF abschwächt."
           }
         }
       }
@@ -172164,6 +173477,26 @@
         }
       }
     },
+    "In the order of the FCL e-book: first acceleration, then post-meal, brake and duration. One step of 15–20 % at a time; give each step a few days." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In der Reihenfolge des FCL-E-Books: zuerst Beschleunigung, dann Nach-Mahlzeit, Bremse und Dauer. Jeweils ein Schritt von 15–20 %; jedem Schritt ein paar Tage geben."
+          }
+        }
+      }
+    },
+    "in use" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "aktiv"
+          }
+        }
+      }
+    },
     "Include IOB & COB in the calendar event data." : {
       "localizations" : {
         "bg" : {
@@ -176036,6 +177369,16 @@
         }
       }
     },
+    "Insulin Sensitivity (ISF)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insulinempfindlichkeit (ISF)"
+          }
+        }
+      }
+    },
     "Insulin sensitivity profile chart, 24 hours" : {
       "localizations" : {
         "bg" : {
@@ -178182,6 +179525,16 @@
         }
       }
     },
+    "IOB Threshold (iobTH)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IOB-Schwelle (iobTH)"
+          }
+        }
+      }
+    },
     "IOBpredBG" : {
       "localizations" : {
         "bg" : {
@@ -178703,6 +180056,17 @@
         }
       }
     },
+    "ISF %@" : {
+      "comment" : "Profile summary",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ISF %@"
+          }
+        }
+      }
+    },
     "ISF %@ mg/dL/U at %@ is outside 9–540 mg/dL/U." : {
       "comment" : "Backup validation",
       "localizations" : {
@@ -178710,6 +180074,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ISF %@ mg/dl/IE um %@ liegt außerhalb von 9–540 mg/dl/IE."
+          }
+        }
+      }
+    },
+    "ISF Adaptation" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ISF-Anpassung"
           }
         }
       }
@@ -179123,6 +180497,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "它可以讓你一目了然地參考即時資訊，並在糖尿病管理中執行快速操作。"
+          }
+        }
+      }
+    },
+    "It also controls SMBs (iobTH, even/odd target) and offers the B30 boost basal after a meal bolus." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Außerdem steuert es die SMBs (iobTH, gerades/ungerades Ziel) und bietet nach einem Mahlzeitenbolus die B30-Boost-Basal."
           }
         }
       }
@@ -181752,6 +183136,16 @@
         }
       }
     },
+    "Last Time" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Letztes Mal"
+          }
+        }
+      }
+    },
     "Last Updated" : {
       "comment" : "Live Activity widget icon label for Last Updated",
       "localizations" : {
@@ -182941,6 +184335,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "將所有設定保留在預設值"
+          }
+        }
+      }
+    },
+    "less insulin" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "weniger Insulin"
           }
         }
       }
@@ -184289,6 +185693,16 @@
         }
       }
     },
+    "Like autotune: what glucose did beyond the effect of the insulin shows where the profile is off. Suggestions go half way to the measured value and at most 20 % per step." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie Autotune: Was die Glukose über die Wirkung des Insulins hinaus getan hat, zeigt, wo das Profil nicht passt. Vorschläge gehen den halben Weg zum gemessenen Wert und höchstens 20 % pro Schritt."
+          }
+        }
+      }
+    },
     "Limit" : {
       "localizations" : {
         "bg" : {
@@ -184813,6 +186227,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "因最大 IOB 而受限。"
+          }
+        }
+      }
+    },
+    "Limits how much weaker the ISF can get below target. 0.7 turns an ISF of 45 into 64 at most." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Begrenzt, wie viel schwächer der ISF unter dem Ziel werden kann. 0,7 macht aus einem ISF von 45 höchstens 64."
           }
         }
       }
@@ -193734,6 +195158,16 @@
         }
       }
     },
+    "Lower limit for the autoISF factor." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Untergrenze für den autoISF-Faktor."
+          }
+        }
+      }
+    },
     "Lower limit of the Autosens Ratio." : {
       "localizations" : {
         "bg" : {
@@ -194120,6 +195554,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "當自動敏感度調整比例大於 1 時，降低目標血糖。"
+          }
+        }
+      }
+    },
+    "Lower values limit autoISF more; FCL users with large meals may need more." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niedrigere Werte begrenzen autoISF stärker; im FCL mit großen Mahlzeiten kann mehr nötig sein."
+          }
+        }
+      }
+    },
+    "Lower values stop insulin earlier and more often; higher values only on a steep, unexplained fall." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niedrigere Werte stoppen Insulin früher und öfter; höhere nur bei einem steilen, unerklärten Abfall."
           }
         }
       }
@@ -203496,6 +204950,28 @@
         }
       }
     },
+    "Meals look fine: no change needed." : {
+      "comment" : "Tuning verdict",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Mahlzeiten sehen gut aus: keine Änderung nötig."
+          }
+        }
+      }
+    },
+    "Meals peak high without later lows: autoISF can act more strongly." : {
+      "comment" : "Tuning verdict",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mahlzeiten steigen hoch an ohne spätere Hypos: autoISF kann stärker wirken."
+          }
+        }
+      }
+    },
     "Mean · GMI · CV" : {
       "localizations" : {
         "de" : {
@@ -204058,6 +205534,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "僅供 Medtronic 和 Dana 用戶使用"
+          }
+        }
+      }
+    },
+    "Medtrum delivers in steps of 0.05 pump units for bolus and basal. With U200 the smallest step is 0.1 U of insulin, and Trio only offers rates and boluses in 0.1 steps." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medtrum gibt Bolus und Basal in Schritten von 0,05 Pumpeneinheiten ab. Mit U200 ist der kleinste Schritt 0,1 IE Insulin, und Trio bietet Raten und Boli nur in 0,1er-Schritten an."
+          }
+        }
+      }
+    },
+    "Medtrum Patch" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medtrum-Patch"
           }
         }
       }
@@ -204989,6 +206485,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "中限"
+          }
+        }
+      }
+    },
+    "Midday (11–16)" : {
+      "comment" : "Tuning meal time",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mittag (11–16)"
           }
         }
       }
@@ -208297,6 +209804,16 @@
         }
       }
     },
+    "Minutes after the bolus during which B30 runs." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minuten nach dem Bolus, in denen B30 läuft."
+          }
+        }
+      }
+    },
     "Misc" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -210179,6 +211696,16 @@
     "More information about Glucose Reading Font" : {
 
     },
+    "more insulin" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "mehr Insulin"
+          }
+        }
+      }
+    },
     "More options" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -210316,6 +211843,17 @@
         }
       }
     },
+    "Morning (5–11)" : {
+      "comment" : "Tuning meal time",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Morgen (5–11)"
+          }
+        }
+      }
+    },
     "Most set this to their largest meal bolus. Then, adjust if needed." : {
       "localizations" : {
         "bg" : {
@@ -210442,6 +211980,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "大多數人會將此設置為他們最大的餐前注射。然後根據需要進行調整。"
+          }
+        }
+      }
+    },
+    "Multiplies the largest possible SMB." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vervielfacht den größtmöglichen SMB."
           }
         }
       }
@@ -215331,6 +216879,16 @@
         }
       }
     },
+    "No ISF adaptation while a high temp target raises sensitivity." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine ISF-Anpassung, solange ein hohes temporäres Ziel die Empfindlichkeit erhöht."
+          }
+        }
+      }
+    },
     "No Libre Transmitter Selected" : {
       "comment" : "No Libre Transmitter Selected",
       "extractionState" : "manual",
@@ -216831,6 +218389,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無提醒"
+          }
+        }
+      }
+    },
+    "No saved profiles yet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine gespeicherten Profile."
           }
         }
       }
@@ -219930,6 +221498,17 @@
     },
     "Not enough room" : {
 
+    },
+    "not in use" : {
+      "comment" : "Profile snapshot: time not in the profile in use",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nicht aktiv"
+          }
+        }
+      }
     },
     "Not included: CGM pairing, Tidepool login and history (glucose, insulin, carbs)." : {
       "localizations" : {
@@ -225148,6 +226727,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "現在"
+          }
+        }
+      }
+    },
+    "now %@" : {
+      "comment" : "Profile snapshot: value in use",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "aktuell %@"
           }
         }
       }
@@ -230813,6 +232403,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開啟延遲選項"
+          }
+        }
+      }
+    },
+    "OpenTrio defaults: autoISF max 1.5 / min 0.7, weights above/below target 0, post-meal 0.005, duration 0.2, acceleration 0.05, brake 0.025, iobTH 100 % (off), SMB size × 1, even/odd target off, B30 off" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OpenTrio-Standardwerte: autoISF Max 1,5 / Min 0,7, Gewichte über/unter dem Ziel 0, nach dem Essen 0,005, Dauer 0,2, Beschleunigung 0,05, Abbremsen 0,025, iobTH 100 % (aus), SMB-Größe × 1, gerades/ungerades Ziel aus, B30 aus"
           }
         }
       }
@@ -238778,6 +240378,47 @@
         }
       }
     },
+    "Photo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto"
+          }
+        }
+      }
+    },
+    "Photo %lld" : {
+      "comment" : "Meal photo number",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto %lld"
+          }
+        }
+      }
+    },
+    "Photos of the Meal" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotos der Mahlzeit"
+          }
+        }
+      }
+    },
+    "Photos that could not be analyzed are not counted. Try again or remove them." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotos, die nicht analysiert werden konnten, werden nicht mitgezählt. Versuche es erneut oder entferne sie."
+          }
+        }
+      }
+    },
     "Pick a duration to mute every Trio alarm. Critical alerts (e.g. occlusion, urgent low) still pierce the snooze." : {
       "localizations" : {
         "bg" : {
@@ -241325,6 +242966,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Positives IOB wird bei diesem Bolus nicht abgezogen."
+          }
+        }
+      }
+    },
+    "Post-Meal Weight" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gewicht nach dem Essen"
+          }
+        }
+      }
+    },
+    "pp-ISF: factor = 1 + delta × weight, only above target + 10 mg/dL and while glucose rises. With 0.02, a rise of 10 mg/dL in 5 minutes gives 1.2." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pp-ISF: Faktor = 1 + Delta × Gewicht, nur über Ziel + 10 mg/dl und solange der Zucker steigt. Mit 0,02 ergibt ein Anstieg von 10 mg/dl in 5 Minuten 1,2."
           }
         }
       }
@@ -244382,6 +246043,27 @@
         }
       }
     },
+    "Profile in Use" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktuelles Profil"
+          }
+        }
+      }
+    },
+    "Profile Not Saved" : {
+      "comment" : "Profile snapshot alert title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil nicht gespeichert"
+          }
+        }
+      }
+    },
     "Profile Override" : {
       "comment" : "Service Section",
       "extractionState" : "manual",
@@ -244516,6 +246198,50 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "設定檔覆蓋"
+          }
+        }
+      }
+    },
+    "Profile Restored" : {
+      "comment" : "Profile snapshot alert title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil wiederhergestellt"
+          }
+        }
+      }
+    },
+    "Profile Saved" : {
+      "comment" : "Profile snapshot alert title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil gespeichert"
+          }
+        }
+      }
+    },
+    "Profile: %lld suggestions" : {
+      "comment" : "Tuning summary",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil: %lld Vorschläge"
+          }
+        }
+      }
+    },
+    "Profile: no change suggested" : {
+      "comment" : "Tuning summary",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil: keine Änderung vorgeschlagen"
           }
         }
       }
@@ -255522,6 +257248,16 @@
         }
       }
     },
+    "Remove Photo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto entfernen"
+          }
+        }
+      }
+    },
     "Remove widget" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -255780,6 +257516,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "移除小工具"
+          }
+        }
+      }
+    },
+    "Rename" : {
+      "comment" : "Profile snapshot rename",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Umbenennen"
           }
         }
       }
@@ -257977,6 +259724,17 @@
         }
       }
     },
+    "Restore \"%@\"?" : {
+      "comment" : "Profile snapshot restore title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ wiederherstellen?"
+          }
+        }
+      }
+    },
     "Restore Backup" : {
       "localizations" : {
         "de" : {
@@ -258008,6 +259766,17 @@
         }
       }
     },
+    "Restore Profile" : {
+      "comment" : "Profile snapshot restore button",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil wiederherstellen"
+          }
+        }
+      }
+    },
     "Restore Selected Settings" : {
       "localizations" : {
         "de" : {
@@ -258028,6 +259797,16 @@
         }
       }
     },
+    "Restore This Profile" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Profil wiederherstellen"
+          }
+        }
+      }
+    },
     "Restored: %@." : {
       "comment" : "Backup alert",
       "localizations" : {
@@ -258035,6 +259814,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Wiederhergestellt: %@."
+          }
+        }
+      }
+    },
+    "Restoring sends the basal rates to the pump first and only then takes over ISF and carb ratios. Before that, the profile in use is saved as \"Before Restore\" and a settings backup is made. Glucose targets and all other settings stay as they are." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beim Wiederherstellen werden zuerst die Basalraten an die Pumpe gesendet und erst danach ISF und Kohlenhydratfaktoren übernommen. Vorher wird das aktuelle Profil als „Vor Wiederherstellung“ gespeichert und ein Einstellungs-Backup angelegt. Zielwerte und alle anderen Einstellungen bleiben unverändert."
           }
         }
       }
@@ -260317,6 +262106,16 @@
         }
       }
     },
+    "Round Down and Switch to %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrunden und auf %@ umstellen"
+          }
+        }
+      }
+    },
     "Rounded for pump" : {
       "localizations" : {
         "bg" : {
@@ -260580,6 +262379,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "立即執行"
+          }
+        }
+      }
+    },
+    "Running" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laufen"
           }
         }
       }
@@ -260854,6 +262663,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "胰島素輸送和碳水化合物輸入的安全邊界設置旨在幫助 OpenTrio 保護您安全。"
+          }
+        }
+      }
+    },
+    "Same as the profile in use" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gleich wie das aktuelle Profil"
           }
         }
       }
@@ -261792,6 +263611,26 @@
         }
       }
     },
+    "Save basal rates, ISF and carb ratios before changing them, to go back if needed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speichere Basalraten, ISF und Kohlenhydratfaktoren, bevor du sie änderst, um bei Bedarf zurückzukehren."
+          }
+        }
+      }
+    },
+    "Save Current Profile" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktuelles Profil speichern"
+          }
+        }
+      }
+    },
     "Save on Pump" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -262069,12 +263908,34 @@
         }
       }
     },
+    "Save Profile" : {
+      "comment" : "Profile snapshot alert title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil speichern"
+          }
+        }
+      }
+    },
     "Saved" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gespeichert"
+          }
+        }
+      }
+    },
+    "Saved as \"%@\"" : {
+      "comment" : "Profile snapshot: current is saved",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gespeichert als „%@“"
           }
         }
       }
@@ -262206,6 +264067,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已儲存的食物"
+          }
+        }
+      }
+    },
+    "Saved Profiles" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gespeicherte Profile"
           }
         }
       }
@@ -262343,6 +264214,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已儲存至 %@"
+          }
+        }
+      }
+    },
+    "Saves the basal rates, ISF and carb ratios in use." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speichert die aktuellen Basalraten, ISF und Kohlenhydratfaktoren."
           }
         }
       }
@@ -269872,6 +271753,16 @@
         }
       }
     },
+    "Set basal rates, ISF and carb ratios first." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lege zuerst Basalraten, ISF und Kohlenhydratfaktoren fest."
+          }
+        }
+      }
+    },
     "Set boundaries for insulin delivery and carb entries to help Trio keep you safe." : {
       "localizations" : {
         "bg" : {
@@ -270134,6 +272025,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "設定顯示數值"
+          }
+        }
+      }
+    },
+    "Set exactly this temporary target to start B30." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setze genau dieses temporäre Ziel, um B30 zu starten."
           }
         }
       }
@@ -271083,6 +272984,16 @@
         }
       }
     },
+    "Set Values" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Werte setzen"
+          }
+        }
+      }
+    },
     "Sets Trio's appearance. Descriptions of each option found below." : {
       "localizations" : {
         "bg" : {
@@ -271628,6 +273539,16 @@
         }
       }
     },
+    "Settings Suggestions" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungsvorschläge"
+          }
+        }
+      }
+    },
     "Setup & Configuraton" : {
       "localizations" : {
         "bg" : {
@@ -272161,6 +274082,27 @@
         }
       }
     },
+    "Several meals end in a low: autoISF acts too strongly." : {
+      "comment" : "Tuning verdict",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mehrere Mahlzeiten enden in einer Hypo: autoISF wirkt zu stark."
+          }
+        }
+      }
+    },
+    "Several photos of one meal (e.g. main dish, side and dessert) are added up to one entry." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mehrere Fotos einer Mahlzeit (z. B. Hauptgericht, Beilage und Nachtisch) werden zu einem Eintrag addiert."
+          }
+        }
+      }
+    },
     "Share anonymous crash reports + usage data." : {
       "localizations" : {
         "bg" : {
@@ -272566,6 +274508,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "分享日誌"
+          }
+        }
+      }
+    },
+    "Share of Max IOB above which SMBs stop. A single SMB may take IOB to at most 130 % of this threshold. With a high temp target that raises sensitivity, the threshold drops with it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anteil von Max IOB, über dem SMBs stoppen. Ein einzelner SMB darf das IOB höchstens auf 130 % dieser Schwelle bringen. Mit einem hohen temporären Ziel, das die Empfindlichkeit erhöht, sinkt die Schwelle mit."
           }
         }
       }
@@ -278685,6 +280637,16 @@
         }
       }
     },
+    "Smallest manual bolus that starts B30." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kleinster manueller Bolus, der B30 startet."
+          }
+        }
+      }
+    },
     "Smart Watch" : {
       "localizations" : {
         "bg" : {
@@ -279344,6 +281306,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "SMB 傳送比率"
+          }
+        }
+      }
+    },
+    "SMB delivery ratio at target." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SMB-Abgabeanteil am Ziel."
+          }
+        }
+      }
+    },
+    "SMB delivery ratio at the top of the range." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SMB-Abgabeanteil am oberen Ende des Bereichs."
           }
         }
       }
@@ -280014,6 +281996,36 @@
         }
       }
     },
+    "SMB Ratio Glucose Range" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuckerbereich für SMB-Anteil"
+          }
+        }
+      }
+    },
+    "SMB Ratio Max" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SMB-Anteil Max"
+          }
+        }
+      }
+    },
+    "SMB Ratio Min" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SMB-Anteil Min"
+          }
+        }
+      }
+    },
     "SMB Settings" : {
       "localizations" : {
         "bg" : {
@@ -280140,6 +282152,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "SMB 設定"
+          }
+        }
+      }
+    },
+    "SMB Size Extension" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SMB-Größenerweiterung"
           }
         }
       }
@@ -280285,6 +282307,16 @@
         }
       }
     },
+    "SMB: Even On, Odd Off" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SMB: gerade an, ungerade aus"
+          }
+        }
+      }
+    },
     "SMBs Off%@" : {
       "localizations" : {
         "bg" : {
@@ -280411,6 +282443,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "微量注射已關閉%@"
+          }
+        }
+      }
+    },
+    "SMBs stop above %@ U IOB." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SMBs stoppen über %@ IE IOB."
           }
         }
       }
@@ -284263,6 +286305,16 @@
         }
       }
     },
+    "Start a workout in OpenTrio on the watch (override button → Workout). OpenTrio then starts the override chosen for the workout, and when it ends the one for afterwards, e.g. a preset with 80 % for 2 hours. Without one, the workout override is stopped. Create the presets under Adjustments first." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starte ein Workout in OpenTrio auf der Watch (Override-Knopf → Workout). OpenTrio startet dann den Override für das Workout und an dessen Ende den für danach, z. B. eine Vorlage mit 80 % für 2 Stunden. Ohne Vorlage für danach wird der Workout-Override beendet. Lege die Vorlagen vorher unter Anpassungen an."
+          }
+        }
+      }
+    },
     "Start AI Evaluation" : {
       "localizations" : {
         "de" : {
@@ -285872,6 +287924,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在 %@ 開始"
+          }
+        }
+      }
+    },
+    "Starts the workout override set in OpenTrio on the iPhone; ending it starts the one for afterwards." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Startet den Workout-Override aus OpenTrio auf dem iPhone; beim Beenden den für danach."
           }
         }
       }
@@ -287897,6 +289959,17 @@
         }
       }
     },
+    "Stop insulin when glucose falls much faster than the insulin explains." : {
+      "comment" : "Mini Hint for Falling Guard",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insulin stoppen, wenn die Glukose viel schneller fällt, als das Insulin erklärt."
+          }
+        }
+      }
+    },
     "Stop override" : {
       "localizations" : {
         "bg" : {
@@ -289344,6 +291417,36 @@
         }
       }
     },
+    "Strength Training" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Krafttraining"
+          }
+        }
+      }
+    },
+    "Strengthens the ISF the longer glucose stays high." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verstärkt den ISF, je länger der Zucker hoch bleibt."
+          }
+        }
+      }
+    },
+    "Strengthens the ISF while glucose rises above target." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verstärkt den ISF, solange der Zucker über dem Ziel steigt."
+          }
+        }
+      }
+    },
     "Style" : {
       "localizations" : {
         "bg" : {
@@ -290144,6 +292247,38 @@
         }
       }
     },
+    "Suggested Profile" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorgeschlagenes Profil"
+          }
+        }
+      }
+    },
+    "Suggestion" : {
+      "comment" : "Name of a suggested profile",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorschlag"
+          }
+        }
+      }
+    },
+    "Suggestion Active" : {
+      "comment" : "Tuning suggestion alert title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorschlag aktiv"
+          }
+        }
+      }
+    },
     "Suggestion for %lld time blocks" : {
       "comment" : "Sensitivity report",
       "localizations" : {
@@ -290162,6 +292297,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nur Vorschläge – Profil in kleinen Schritten ändern und mit dem Diabetes-Team besprechen."
+          }
+        }
+      }
+    },
+    "Suggestions only, calculated from your data with fixed rules (no AI). Overrides and temporary targets are left out. Sport, illness or unusual days can mislead them: check before you use them and talk to your diabetes team." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur Vorschläge, aus deinen Daten mit festen Regeln berechnet (keine KI). Overrides und temporäre Ziele bleiben außen vor. Sport, Krankheit oder ungewöhnliche Tage können sie verfälschen: Prüfe sie vor der Übernahme und sprich mit deinem Diabetesteam."
           }
         }
       }
@@ -298954,6 +301099,16 @@
         }
       }
     },
+    "The basal rates are sent to the pump, ISF and carb ratios are replaced. The profile in use is saved as \"Before Restore\" first." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Basalraten werden an die Pumpe gesendet, ISF und Kohlenhydratfaktoren werden ersetzt. Das aktuelle Profil wird vorher als „Vor Wiederherstellung“ gespeichert."
+          }
+        }
+      }
+    },
     "The basal schedule and delivery limits on the pump have not been updated for the current insulin concentration yet. Until this succeeds, the pump's own basal schedule runs in the previous units." : {
       "localizations" : {
         "de" : {
@@ -299231,6 +301386,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已執行注射，但無法記錄碳水。請手動記錄。"
+          }
+        }
+      }
+    },
+    "The budget is this many hours of your highest scheduled basal rate. With a highest rate of 1 U/h and 3 hours, autoISF may give up to 3 U more than plain oref within 3 hours." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Budget sind so viele Stunden deiner höchsten Basalrate. Bei höchstens 1 IE/h und 3 Stunden darf autoISF in 3 Stunden bis zu 3 IE mehr geben als reines oref."
           }
         }
       }
@@ -302216,6 +304381,26 @@
         }
       }
     },
+    "The idea comes from GlucOS (UC Davis), where it is called the biological invariant. Not active in Basal Testing." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Idee stammt aus GlucOS (UC Davis), dort „biological invariant“. Im Basaltest nicht aktiv."
+          }
+        }
+      }
+    },
+    "The idea comes from GlucOS (UC Davis), which runs its machine-learning dosing within such a budget." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Idee stammt aus GlucOS (UC Davis), das seine Machine-Learning-Dosierung in einem solchen Budget laufen lässt."
+          }
+        }
+      }
+    },
     "The insulin concentration was changed, but the basal schedule and delivery limits on the pump could not be updated (%@). Until this succeeds, the pump's own basal schedule still runs in the previous units. Tap \"Update Pump\" to try again." : {
       "comment" : "Insulin concentration change error",
       "localizations" : {
@@ -302223,6 +304408,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Die Insulinkonzentration wurde geändert, aber Basalprofil und Abgabelimits auf der Pumpe konnten nicht aktualisiert werden (%@). Bis das gelingt, läuft das eigene Basalprofil der Pumpe noch in den bisherigen Einheiten. Tippe auf „Pumpe aktualisieren“, um es erneut zu versuchen."
+          }
+        }
+      }
+    },
+    "The ISF is divided by the autoISF factor: 1.5 turns an ISF of 45 into 30. This limits how much stronger the ISF can get." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der ISF wird durch den autoISF-Faktor geteilt: 1,5 macht aus einem ISF von 45 einen von 30. Das begrenzt, wie viel stärker der ISF werden kann."
+          }
+        }
+      }
+    },
+    "The largest SMB (from Max SMB/UAM Basal Minutes) is multiplied by this value. Max Bolus and Max IOB still apply." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der größte SMB (aus Max SMB/UAM Basal-Minuten) wird mit diesem Wert multipliziert. Max Bolus und Max IOB gelten weiterhin."
           }
         }
       }
@@ -303687,6 +305892,16 @@
         }
       }
     },
+    "The patch's own limits count pump units: hourly maximum %@ = %@ U and daily maximum %@ = %@ U of insulin. Trio cannot change them; to keep your usual limits, enter half the value under Pump → Patch Settings." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die eigenen Grenzen des Patches zählen Pumpeneinheiten: Stundenmaximum %@ = %@ IE und Tagesmaximum %@ = %@ IE Insulin. Trio kann sie nicht ändern; für deine gewohnten Grenzen den halben Wert unter Pumpe → Patch-Einstellungen eintragen."
+          }
+        }
+      }
+    },
     "The photo could not be prepared for analysis." : {
       "localizations" : {
         "de" : {
@@ -304739,6 +306954,17 @@
         }
       }
     },
+    "The suggested profile is active and saved as \"%@\". Your previous profile is listed as \"Before Restore\" under Saved Profiles." : {
+      "comment" : "Tuning suggestion alert",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das vorgeschlagene Profil ist aktiv und als „%@“ gespeichert. Dein bisheriges Profil steht als „Vor Wiederherstellung“ unter Gespeicherte Profile."
+          }
+        }
+      }
+    },
     "The summary shown under \"Data Sent\" goes to %@. It contains no name and no dates, only statistics, time of day and your settings. The request is billed to your API key." : {
       "localizations" : {
         "de" : {
@@ -305146,6 +307372,49 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "華沙方法幫助考慮到餐後因脂肪和蛋白質引起的延遲血糖峰值。它使用脂肪-蛋白質單位 (FPU) 計算脂肪和蛋白質的碳水化合物影響。該系統在幾小時內分散胰島素釋放，以模擬自然胰島素釋放，幫助管理餐後血糖峰值。"
+          }
+        }
+      }
+    },
+    "The workout could not be started." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Workout konnte nicht gestartet werden."
+          }
+        }
+      }
+    },
+    "Then a low (%@): one step (%@ U) less." : {
+      "comment" : "Meal recall outcome",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Danach eine Hypo (%@): einen Schritt (%@ IE) weniger."
+          }
+        }
+      }
+    },
+    "Then a rise of +%@: one step (%@ U) more." : {
+      "comment" : "Meal recall outcome",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Danach ein Anstieg um +%@: einen Schritt (%@ IE) mehr."
+          }
+        }
+      }
+    },
+    "Then in range (peak +%@): same bolus." : {
+      "comment" : "Meal recall outcome",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Danach im Zielbereich (Spitze +%@): gleicher Bolus."
           }
         }
       }
@@ -307340,6 +309609,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "這個上限防止系統在碳水化合物吸收不可見時高估所需的胰島素量，為準確劑量提供了保護。"
+          }
+        }
+      }
+    },
+    "This catches what the forecasts do not know about: exercise without an override, insulin delivered twice, an ISF that is too weak. It acts before a low is predicted; the low glucose suspend works as before." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das fängt ab, was die Vorhersagen nicht kennen: Sport ohne Override, doppelt abgegebenes Insulin, einen zu schwachen ISF. Er greift, bevor eine Hypo vorhergesagt wird; die Abschaltung bei niedriger Glukose arbeitet wie bisher."
           }
         }
       }
@@ -313088,6 +315367,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "這防止過度劑量，特別是在胰島素敏感性變化的時候，增強安全性。"
+          }
+        }
+      }
+    },
+    "This profile no longer exists." : {
+      "comment" : "Profile snapshot error",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Profil gibt es nicht mehr."
           }
         }
       }
@@ -321516,6 +323806,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "提示音"
+          }
+        }
+      }
+    },
+    "Too few meals to judge yet." : {
+      "comment" : "Tuning verdict",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch zu wenige Mahlzeiten für eine Beurteilung."
           }
         }
       }
@@ -335079,6 +337380,17 @@
         }
       }
     },
+    "Unexplained fall per hour that stops insulin." : {
+      "comment" : "Mini Hint for Falling Guard Limit",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unerklärter Abfall pro Stunde, der das Insulin stoppt."
+          }
+        }
+      }
+    },
     "unit" : {
       "localizations" : {
         "bg" : {
@@ -336554,6 +338866,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "直到 %@"
+          }
+        }
+      }
+    },
+    "Up to 10 mg/dL (0.6 mmol/L) above target the curve turns negative: −0.2 at target, −0.5 from 30 mg/dL (1.7 mmol/L) below. This weight scales it: 0.7 gives 0.86 at target and 0.65 further below, so less insulin. autoISF Min still applies. 0 turns it off." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bis 10 mg/dl (0,6 mmol/l) über dem Ziel wird die Kurve negativ: −0,2 am Ziel, −0,5 ab 30 mg/dl (1,7 mmol/l) darunter. Dieses Gewicht skaliert sie: 0,7 ergibt 0,86 am Ziel und 0,65 weiter darunter, also weniger Insulin. autoISF Min gilt weiterhin. 0 schaltet es aus."
           }
         }
       }
@@ -338820,6 +341142,16 @@
         }
       }
     },
+    "Upper limit for the autoISF factor." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obergrenze für den autoISF-Faktor."
+          }
+        }
+      }
+    },
     "Upper limit of the Autosens Ratio." : {
       "localizations" : {
         "bg" : {
@@ -339735,6 +342067,16 @@
         }
       }
     },
+    "Use a curve fit of the last 15 to 45 minutes." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nutzt eine Kurvenanpassung über die letzten 15 bis 45 Minuten."
+          }
+        }
+      }
+    },
     "Use a sigmoid function for ISF (and for CR, when enabled), instead of the default Logarithmic formula. Requires the Dynamic ISF setting to be enabled in settings\n\nThe Adjustment setting adjusts the slope of the curve (Y: Dynamic ratio, X: Blood Glucose). A lower value ==> less steep == less aggressive.\n\nThe autosens.min/max settings determines both the max/min limits for the dynamic ratio AND how much the dynamic ratio is adjusted. If AF is the slope of the curve, the autosens.min/max is the height of the graph, the Y-interval, where Y: dynamic ratio. The curve will always have a sigmoid shape, no matter which autosens.min/max settings are used, meaning these settings have big consequences for the outcome of the computed dynamic ISF. Please be careful setting a too high autosens.max value. With a proper profile ISF setting, you will probably never need it to be higher than 1.5\n\nAn Autosens.max limit > 1.5 is not advisable when using the sigmoid function." : {
       "comment" : "Use Sigmoid Function",
       "extractionState" : "manual",
@@ -340006,6 +342348,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "使用自動調整"
+          }
+        }
+      }
+    },
+    "Use bolus from last time, %@ units" : {
+      "comment" : "Meal recall",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bolus vom letzten Mal übernehmen, %@ Einheiten"
           }
         }
       }
@@ -340819,6 +343172,16 @@
         }
       }
     },
+    "Use Glucose Acceleration" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuckerbeschleunigung nutzen"
+          }
+        }
+      }
+    },
     "Use local glucose server" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -341094,6 +343457,27 @@
         }
       }
     },
+    "Use Suggested Profile" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorschlag als Profil übernehmen"
+          }
+        }
+      }
+    },
+    "Use the suggested profile?" : {
+      "comment" : "Tuning confirmation",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorgeschlagenes Profil übernehmen?"
+          }
+        }
+      }
+    },
     "Use These Values" : {
       "localizations" : {
         "de" : {
@@ -341236,6 +343620,16 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Use this to check whether your basal rates hold you steady. OpenTrio makes no changes unless your glucose goes low. Then it stops your basal until you come back up.\nOpenTrio also stops adjusting for sensitivity, so you see your own settings at work. Turning this on cancels any temp basal OpenTrio set. Use it for short, planned times."
+          }
+        }
+      }
+    },
+    "Use This Weight" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gewicht übernehmen"
           }
         }
       }
@@ -342741,6 +345135,16 @@
         }
       }
     },
+    "Value Sets" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wertesätze"
+          }
+        }
+      }
+    },
     "value: %lf" : {
       "localizations" : {
         "bg" : {
@@ -344204,6 +346608,16 @@
         }
       }
     },
+    "Wait until all photos are analyzed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warte, bis alle Fotos analysiert sind."
+          }
+        }
+      }
+    },
     "Waiting for %@…" : {
       "comment" : "AI report progress",
       "localizations" : {
@@ -344211,6 +346625,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Warte auf %@ …"
+          }
+        }
+      }
+    },
+    "Walking" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gehen"
           }
         }
       }
@@ -344482,6 +346906,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "當注射時血糖非常低或預測為非常低時的警告。"
+          }
+        }
+      }
+    },
+    "Warning: autoISF changes your insulin dosing directly. Start with small weights, watch the reason in the loop status and change one setting at a time." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warnung: autoISF verändert deine Insulindosierung direkt. Beginne mit kleinen Gewichten, beobachte die Begründung im Loop-Status und ändere jeweils nur eine Einstellung."
+          }
+        }
+      }
+    },
+    "Warning: B30 skips most of oref's other checks while it runs." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warnung: Solange B30 läuft, übergeht es die meisten anderen Prüfungen von oref."
           }
         }
       }
@@ -346073,6 +348517,17 @@
         }
       }
     },
+    "Watch the next meals for a few days before the next step." : {
+      "comment" : "Tuning suggestion alert",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beobachte die nächsten Mahlzeiten ein paar Tage, bevor du den nächsten Schritt machst."
+          }
+        }
+      }
+    },
     "Watch/Carplay Widget Style" : {
       "localizations" : {
         "bg" : {
@@ -346992,6 +349447,37 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "週"
+          }
+        }
+      }
+    },
+    "Weight Above Target" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gewicht über dem Ziel"
+          }
+        }
+      }
+    },
+    "Weight Below Target" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gewicht unter dem Ziel"
+          }
+        }
+      }
+    },
+    "Weight Changed" : {
+      "comment" : "Tuning suggestion alert title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gewicht geändert"
           }
         }
       }
@@ -348980,6 +351466,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "當在注射計算器中選擇「超級注射」時，您的當前基礎率乘以「超級注射百分比」將會加到您的注射建議中。"
+          }
+        }
+      }
+    },
+    "When a loop would take that above the budget, it doses as plain oref instead. Loops in which autoISF gave less count against the tally. The loop status shows the tally, e.g. \"aISF budget 1.2/3U\", and \": oref\" when the budget was used up." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Würde ein Loop das Budget überschreiten, dosiert er stattdessen wie reines oref. Loops, in denen autoISF weniger gab, werden gegengerechnet. Der Loop-Status zeigt den Stand, z. B. „aISF budget 1.2/3U“, und „: oref“, wenn das Budget aufgebraucht war."
           }
         }
       }
@@ -351951,6 +354447,16 @@
         }
       }
     },
+    "While B30 runs, SMBs are off. The max safe basal and the low glucose suspend still apply." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solange B30 läuft, sind SMBs aus. Die maximale sichere Basal und die Abschaltung bei niedrigem Zucker gelten weiterhin."
+          }
+        }
+      }
+    },
     "While onboarding, Trio continues to operate with your prior settings." : {
       "localizations" : {
         "bg" : {
@@ -352924,6 +355430,16 @@
         }
       }
     },
+    "With a high temporary target and \"High Temptarget Raises Sensitivity\" on, autoISF leaves the ISF alone." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit einem hohen temporären Ziel und eingeschaltetem „Hohes temporäres Ziel erhöht die Empfindlichkeit“ lässt autoISF den ISF unverändert."
+          }
+        }
+      }
+    },
     "With Live Activities enabled, Trio displays your choice of the following current data on your iPhone's Lock Screen and in the Dynamic Island:" : {
       "localizations" : {
         "bg" : {
@@ -353060,13 +355576,45 @@
         }
       }
     },
+    "With this concentration the pump cannot deliver these basal rates. They can be rounded down to the next deliverable rate:\n\n%@\n\nYour current profile is saved first and can be restored under Therapy → Saved Profiles." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit dieser Konzentration kann die Pumpe diese Basalraten nicht abgeben. Sie lassen sich auf die nächste abgebbare Rate abrunden:\n\n%@\n\nDein aktuelles Profil wird vorher gespeichert und lässt sich unter Therapie → Gespeicherte Profile wiederherstellen."
+          }
+        }
+      }
+    },
     "With this insulin concentration your pump cannot deliver these basal rates exactly: %@. Please change them in Therapy → Basal Rates to rates the pump can deliver (for U200 on Omnipod: steps of 0.1 U/hr), then try again. Nothing was changed." : {
       "comment" : "Insulin concentration change error",
+      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mit dieser Insulinkonzentration kann deine Pumpe diese Basalraten nicht exakt abgeben: %@. Bitte ändere sie unter Therapie → Basalraten auf Werte, die die Pumpe abgeben kann (bei U200 mit Omnipod: Schritte von 0,1 IE/Std), und versuche es dann erneut. Es wurde nichts geändert."
+          }
+        }
+      }
+    },
+    "With this insulin concentration your pump cannot deliver these basal rates exactly: %@. Please change them in Therapy → Basal Rates to rates the pump can deliver (for U200: steps of 0.1 U/hr), then try again. Nothing was changed." : {
+      "comment" : "Insulin concentration change error",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit dieser Insulinkonzentration kann deine Pumpe diese Basalraten nicht exakt abgeben: %@. Bitte ändere sie unter Therapie → Basalraten auf Werte, die die Pumpe abgeben kann (bei U200: Schritte von 0,1 IE/h), und versuche es dann erneut. Es wurde nichts geändert."
+          }
+        }
+      }
+    },
+    "With this on, an odd target (e.g. 99 mg/dL or 5.5 mmol/L) switches SMBs off. An even target allows them, but only if your SMB settings allow them too." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ist das an, schaltet ein ungerades Ziel (z. B. 99 mg/dl oder 5,5 mmol/l) die SMBs aus. Ein gerades Ziel erlaubt sie, aber nur, wenn deine SMB-Einstellungen sie auch erlauben."
           }
         }
       }
@@ -353216,6 +355764,60 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Freigabe zurücknehmen"
+          }
+        }
+      }
+    },
+    "Workout" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Workout"
+          }
+        }
+      }
+    },
+    "Workout ended: Override \"%@\" started." : {
+      "comment" : "Watch workout acknowledgment",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Workout beendet: Override „%@“ gestartet."
+          }
+        }
+      }
+    },
+    "Workout ended: Override stopped." : {
+      "comment" : "Watch workout acknowledgment",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Workout beendet: Override gestoppt."
+          }
+        }
+      }
+    },
+    "Workout: Override \"%@\" started." : {
+      "comment" : "Watch workout acknowledgment",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Workout: Override „%@“ gestartet."
+          }
+        }
+      }
+    },
+    "Workout: the override could not be changed." : {
+      "comment" : "Watch workout acknowledgment",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Workout: Der Override konnte nicht geändert werden."
           }
         }
       }
@@ -357216,6 +359818,16 @@
         }
       }
     },
+    "Your profile in use is saved first and can be restored under Therapy → Saved Profiles. The basal rates are sent to the pump." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dein aktuelles Profil wird vorher gespeichert und lässt sich unter Therapie → Gespeicherte Profile wiederherstellen. Die Basalraten werden an die Pumpe gesendet."
+          }
+        }
+      }
+    },
     "Your pump and CGM configurations are retained and fully functional." : {
       "localizations" : {
         "bg" : {
@@ -357892,2505 +360504,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ZT（零臨時目標）"
-          }
-        }
-      }
-    },
-    "Photo" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Foto"
-          }
-        }
-      }
-    },
-    "Photos of the Meal" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fotos der Mahlzeit"
-          }
-        }
-      }
-    },
-    "Add Another Photo" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Weiteres Foto hinzufügen"
-          }
-        }
-      }
-    },
-    "Remove Photo" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Foto entfernen"
-          }
-        }
-      }
-    },
-    "Photo %lld" : {
-      "comment" : "Meal photo number",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Foto %lld"
-          }
-        }
-      }
-    },
-    "Several photos of one meal (e.g. main dish, side and dessert) are added up to one entry." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mehrere Fotos einer Mahlzeit (z. B. Hauptgericht, Beilage und Nachtisch) werden zu einem Eintrag addiert."
-          }
-        }
-      }
-    },
-    "Estimate (Sum of %lld Photos)" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schätzung (Summe aus %lld Fotos)"
-          }
-        }
-      }
-    },
-    "Wait until all photos are analyzed." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Warte, bis alle Fotos analysiert sind."
-          }
-        }
-      }
-    },
-    "Photos that could not be analyzed are not counted. Try again or remove them." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fotos, die nicht analysiert werden konnten, werden nicht mitgezählt. Versuche es erneut oder entferne sie."
-          }
-        }
-      }
-    },
-    "Activate autoISF" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF aktivieren"
-          }
-        }
-      }
-    },
-    "Dynamic ISF is on. Turning on autoISF turns Dynamic ISF off." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dynamischer ISF ist an. Wenn du autoISF einschaltest, wird der dynamische ISF ausgeschaltet."
-          }
-        }
-      }
-    },
-    "Adapt the ISF to how high glucose is, how fast it rises and how long it stays high." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Passt den ISF daran an, wie hoch der Zucker ist, wie schnell er steigt und wie lange er hoch bleibt."
-          }
-        }
-      }
-    },
-    "Default: Off" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: Aus"
-          }
-        }
-      }
-    },
-    "autoISF strengthens your ISF when glucose is above target and keeps rising or stays high, and weakens it below target. The factors below decide how much; the strongest one wins and is kept within autoISF Min and autoISF Max." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF verstärkt deinen ISF, wenn der Zucker über dem Ziel liegt und weiter steigt oder hoch bleibt, und schwächt ihn unter dem Ziel ab. Wie stark, bestimmen die Faktoren unten; der stärkste gewinnt und bleibt innerhalb von autoISF Min und autoISF Max."
-          }
-        }
-      }
-    },
-    "It also controls SMBs (iobTH, even/odd target) and offers the B30 boost basal after a meal bolus." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Außerdem steuert es die SMBs (iobTH, gerades/ungerades Ziel) und bietet nach einem Mahlzeitenbolus die B30-Boost-Basal."
-          }
-        }
-      }
-    },
-    "autoISF and Dynamic ISF exclude each other. Autosens keeps working alongside autoISF." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF und dynamischer ISF schließen sich gegenseitig aus. Autosens arbeitet neben autoISF weiter."
-          }
-        }
-      }
-    },
-    "Warning: autoISF changes your insulin dosing directly. Start with small weights, watch the reason in the loop status and change one setting at a time." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Warnung: autoISF verändert deine Insulindosierung direkt. Beginne mit kleinen Gewichten, beobachte die Begründung im Loop-Status und ändere jeweils nur eine Einstellung."
-          }
-        }
-      }
-    },
-    "autoISF Max" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF Max"
-          }
-        }
-      }
-    },
-    "Upper limit for the autoISF factor." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Obergrenze für den autoISF-Faktor."
-          }
-        }
-      }
-    },
-    "ISF Adaptation" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ISF-Anpassung"
-          }
-        }
-      }
-    },
-    "Default: 1.5" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 1,5"
-          }
-        }
-      }
-    },
-    "The ISF is divided by the autoISF factor: 1.5 turns an ISF of 45 into 30. This limits how much stronger the ISF can get." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der ISF wird durch den autoISF-Faktor geteilt: 1,5 macht aus einem ISF von 45 einen von 30. Das begrenzt, wie viel stärker der ISF werden kann."
-          }
-        }
-      }
-    },
-    "autoISF Min" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF Min"
-          }
-        }
-      }
-    },
-    "Lower limit for the autoISF factor." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Untergrenze für den autoISF-Faktor."
-          }
-        }
-      }
-    },
-    "Default: 0.7" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 0,7"
-          }
-        }
-      }
-    },
-    "Limits how much weaker the ISF can get below target. 0.7 turns an ISF of 45 into 64 at most." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Begrenzt, wie viel schwächer der ISF unter dem Ziel werden kann. 0,7 macht aus einem ISF von 45 höchstens 64."
-          }
-        }
-      }
-    },
-    "Weight Above Target" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gewicht über dem Ziel"
-          }
-        }
-      }
-    },
-    "How strongly glucose above target strengthens the ISF." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wie stark Zucker über dem Ziel den ISF verstärkt."
-          }
-        }
-      }
-    },
-    "Default: 0.3" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 0,3"
-          }
-        }
-      }
-    },
-    "bg-ISF: from 20 mg/dL (1.1 mmol/L) above target a curve rises with glucose and reaches 0.7 at 90 mg/dL (5 mmol/L) above target. This weight scales the curve: 0.3 gives a factor of 1.21 there. 0 turns it off." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "bg-ISF: ab 20 mg/dl (1,1 mmol/l) über dem Ziel steigt eine Kurve mit dem Zucker an und erreicht bei 90 mg/dl (5 mmol/l) über dem Ziel 0,7. Dieses Gewicht skaliert die Kurve: 0,3 ergibt dort einen Faktor von 1,21. 0 schaltet es aus."
-          }
-        }
-      }
-    },
-    "Weight Below Target" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gewicht unter dem Ziel"
-          }
-        }
-      }
-    },
-    "How strongly glucose below target weakens the ISF." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wie stark Zucker unter dem Ziel den ISF abschwächt."
-          }
-        }
-      }
-    },
-    "Up to 10 mg/dL (0.6 mmol/L) above target the curve turns negative: −0.2 at target, −0.5 from 30 mg/dL (1.7 mmol/L) below. This weight scales it: 0.7 gives 0.86 at target and 0.65 further below, so less insulin. autoISF Min still applies. 0 turns it off." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bis 10 mg/dl (0,6 mmol/l) über dem Ziel wird die Kurve negativ: −0,2 am Ziel, −0,5 ab 30 mg/dl (1,7 mmol/l) darunter. Dieses Gewicht skaliert sie: 0,7 ergibt 0,86 am Ziel und 0,65 weiter darunter, also weniger Insulin. autoISF Min gilt weiterhin. 0 schaltet es aus."
-          }
-        }
-      }
-    },
-    "Post-Meal Weight" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gewicht nach dem Essen"
-          }
-        }
-      }
-    },
-    "Strengthens the ISF while glucose rises above target." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verstärkt den ISF, solange der Zucker über dem Ziel steigt."
-          }
-        }
-      }
-    },
-    "Default: 0.02" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 0,02"
-          }
-        }
-      }
-    },
-    "pp-ISF: factor = 1 + delta × weight, only above target + 10 mg/dL and while glucose rises. With 0.02, a rise of 10 mg/dL in 5 minutes gives 1.2." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "pp-ISF: Faktor = 1 + Delta × Gewicht, nur über Ziel + 10 mg/dl und solange der Zucker steigt. Mit 0,02 ergibt ein Anstieg von 10 mg/dl in 5 Minuten 1,2."
-          }
-        }
-      }
-    },
-    "Duration Weight" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gewicht der Dauer"
-          }
-        }
-      }
-    },
-    "Strengthens the ISF the longer glucose stays high." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verstärkt den ISF, je länger der Zucker hoch bleibt."
-          }
-        }
-      }
-    },
-    "Default: 0.6" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 0,6"
-          }
-        }
-      }
-    },
-    "dura-ISF: when glucose stays within 5 % of its average for at least 10 minutes above target, the factor grows with time and with the distance to target." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "dura-ISF: bleibt der Zucker mindestens 10 Minuten über dem Ziel innerhalb von 5 % seines Durchschnitts, wächst der Faktor mit der Zeit und mit dem Abstand zum Ziel."
-          }
-        }
-      }
-    },
-    "Use Glucose Acceleration" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zuckerbeschleunigung nutzen"
-          }
-        }
-      }
-    },
-    "Use a curve fit of the last 15 to 45 minutes." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nutzt eine Kurvenanpassung über die letzten 15 bis 45 Minuten."
-          }
-        }
-      }
-    },
-    "Default: On" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: An"
-          }
-        }
-      }
-    },
-    "acce-ISF: a parabola is fitted to the recent glucose values. Only a good fit (R² ≥ 0.9) counts: speeding up strengthens the ISF, slowing down weakens it." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "acce-ISF: an die letzten Zuckerwerte wird eine Parabel angepasst. Nur eine gute Anpassung (R² ≥ 0,9) zählt: Beschleunigung verstärkt den ISF, Abbremsen schwächt ihn ab."
-          }
-        }
-      }
-    },
-    "Acceleration Weight" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gewicht der Beschleunigung"
-          }
-        }
-      }
-    },
-    "Effect of glucose speeding up away from target." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wirkung, wenn der Zucker sich beschleunigt vom Ziel entfernt."
-          }
-        }
-      }
-    },
-    "Default: 0.15" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 0,15"
-          }
-        }
-      }
-    },
-    "Higher values strengthen the ISF more while glucose speeds up away from target." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Höhere Werte verstärken den ISF mehr, solange sich der Zucker beschleunigt vom Ziel entfernt."
-          }
-        }
-      }
-    },
-    "Brake Weight" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gewicht des Abbremsens"
-          }
-        }
-      }
-    },
-    "Effect of glucose slowing down or turning." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wirkung, wenn der Zucker abbremst oder dreht."
-          }
-        }
-      }
-    },
-    "Higher values weaken the ISF more while glucose slows down, and when the curve predicts glucose below target within 30 minutes." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Höhere Werte schwächen den ISF mehr ab, solange der Zucker abbremst, und wenn die Kurve innerhalb von 30 Minuten Zucker unter dem Ziel vorhersagt."
-          }
-        }
-      }
-    },
-    "autoISF Off With Exercise" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF aus bei Sport"
-          }
-        }
-      }
-    },
-    "No ISF adaptation while a high temp target raises sensitivity." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keine ISF-Anpassung, solange ein hohes temporäres Ziel die Empfindlichkeit erhöht."
-          }
-        }
-      }
-    },
-    "With a high temporary target and \"High Temptarget Raises Sensitivity\" on, autoISF leaves the ISF alone." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mit einem hohen temporären Ziel und eingeschaltetem „Hohes temporäres Ziel erhöht die Empfindlichkeit“ lässt autoISF den ISF unverändert."
-          }
-        }
-      }
-    },
-    "SMB: Even On, Odd Off" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SMB: gerade an, ungerade aus"
-          }
-        }
-      }
-    },
-    "Even target allows SMBs, odd target blocks them." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ein gerades Ziel erlaubt SMBs, ein ungerades sperrt sie."
-          }
-        }
-      }
-    },
-    "autoISF SMB" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF SMB"
-          }
-        }
-      }
-    },
-    "With this on, an odd target (e.g. 99 mg/dL or 5.5 mmol/L) switches SMBs off. An even target allows them, but only if your SMB settings allow them too." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ist das an, schaltet ein ungerades Ziel (z. B. 99 mg/dl oder 5,5 mmol/l) die SMBs aus. Ein gerades Ziel erlaubt sie, aber nur, wenn deine SMB-Einstellungen sie auch erlauben."
-          }
-        }
-      }
-    },
-    "An even temporary target below 100 mg/dL allows SMBs at full delivery ratio." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ein gerades temporäres Ziel unter 100 mg/dl erlaubt SMBs mit vollem Abgabeanteil."
-          }
-        }
-      }
-    },
-    "IOB Threshold (iobTH)" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "IOB-Schwelle (iobTH)"
-          }
-        }
-      }
-    },
-    "SMBs stop above %@ U IOB." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SMBs stoppen über %@ IE IOB."
-          }
-        }
-      }
-    },
-    "100 % turns the threshold off." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "100 % schaltet die Schwelle aus."
-          }
-        }
-      }
-    },
-    "Default: 100 % (off)" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 100 % (aus)"
-          }
-        }
-      }
-    },
-    "Share of Max IOB above which SMBs stop. A single SMB may take IOB to at most 130 % of this threshold. With a high temp target that raises sensitivity, the threshold drops with it." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Anteil von Max IOB, über dem SMBs stoppen. Ein einzelner SMB darf das IOB höchstens auf 130 % dieser Schwelle bringen. Mit einem hohen temporären Ziel, das die Empfindlichkeit erhöht, sinkt die Schwelle mit."
-          }
-        }
-      }
-    },
-    "SMB Ratio Glucose Range" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zuckerbereich für SMB-Anteil"
-          }
-        }
-      }
-    },
-    "0 keeps the fixed SMB delivery ratio." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "0 behält den festen SMB-Abgabeanteil."
-          }
-        }
-      }
-    },
-    "Default: 0 (off)" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 0 (aus)"
-          }
-        }
-      }
-    },
-    "Above 0 the SMB delivery ratio rises from SMB Ratio Min at target to SMB Ratio Max at target + this range." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Über 0 steigt der SMB-Abgabeanteil von SMB-Anteil Min am Ziel bis SMB-Anteil Max bei Ziel + diesem Bereich."
-          }
-        }
-      }
-    },
-    "SMB Ratio Min" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SMB-Anteil Min"
-          }
-        }
-      }
-    },
-    "SMB delivery ratio at target." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SMB-Abgabeanteil am Ziel."
-          }
-        }
-      }
-    },
-    "Default: 50 %" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 50 %"
-          }
-        }
-      }
-    },
-    "SMB Ratio Max" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SMB-Anteil Max"
-          }
-        }
-      }
-    },
-    "SMB delivery ratio at the top of the range." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SMB-Abgabeanteil am oberen Ende des Bereichs."
-          }
-        }
-      }
-    },
-    "Default: 80 %" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 80 %"
-          }
-        }
-      }
-    },
-    "SMB Size Extension" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SMB-Größenerweiterung"
-          }
-        }
-      }
-    },
-    "Multiplies the largest possible SMB." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vervielfacht den größtmöglichen SMB."
-          }
-        }
-      }
-    },
-    "Default: 1 (off)" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 1 (aus)"
-          }
-        }
-      }
-    },
-    "The largest SMB (from Max SMB/UAM Basal Minutes) is multiplied by this value. Max Bolus and Max IOB still apply." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der größte SMB (aus Max SMB/UAM Basal-Minuten) wird mit diesem Wert multipliziert. Max Bolus und Max IOB gelten weiterhin."
-          }
-        }
-      }
-    },
-    "Activate B30" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "B30 aktivieren"
-          }
-        }
-      }
-    },
-    "Boost basal after a meal bolus with an eating soon target." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Boost-Basal nach einem Mahlzeitenbolus mit Bald-essen-Ziel."
-          }
-        }
-      }
-    },
-    "B30 (from AIMI) raises the basal for a while after a manual bolus, to fill the insulin depot before the meal. It starts only when all of this is true:" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "B30 (aus AIMI) erhöht nach einem manuellen Bolus eine Zeit lang die Basal, um das Insulindepot vor der Mahlzeit zu füllen. Es startet nur, wenn alles davon zutrifft:"
-          }
-        }
-      }
-    },
-    "• a manual bolus of at least the minimum bolus\n• a temporary target equal to the B30 target\n• glucose below the upper limit and its rise below the upper delta" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "• ein manueller Bolus von mindestens dem Mindestbolus\n• ein temporäres Ziel gleich dem B30-Ziel\n• Zucker unter der Obergrenze und Anstieg unter dem oberen Delta"
-          }
-        }
-      }
-    },
-    "While B30 runs, SMBs are off. The max safe basal and the low glucose suspend still apply." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Solange B30 läuft, sind SMBs aus. Die maximale sichere Basal und die Abschaltung bei niedrigem Zucker gelten weiterhin."
-          }
-        }
-      }
-    },
-    "Warning: B30 skips most of oref's other checks while it runs." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Warnung: Solange B30 läuft, übergeht es die meisten anderen Prüfungen von oref."
-          }
-        }
-      }
-    },
-    "B30 Minimum Bolus" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "B30 Mindestbolus"
-          }
-        }
-      }
-    },
-    "Smallest manual bolus that starts B30." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kleinster manueller Bolus, der B30 startet."
-          }
-        }
-      }
-    },
-    "Default: 1 U" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 1 IE"
-          }
-        }
-      }
-    },
-    "B30 Duration" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "B30 Dauer"
-          }
-        }
-      }
-    },
-    "Minutes after the bolus during which B30 runs." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Minuten nach dem Bolus, in denen B30 läuft."
-          }
-        }
-      }
-    },
-    "Default: 30 min" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 30 min"
-          }
-        }
-      }
-    },
-    "B30 Target" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "B30 Ziel"
-          }
-        }
-      }
-    },
-    "Set exactly this temporary target to start B30." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Setze genau dieses temporäre Ziel, um B30 zu starten."
-          }
-        }
-      }
-    },
-    "Default: 90 mg/dL (5.0 mmol/L)" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 90 mg/dl (5,0 mmol/l)"
-          }
-        }
-      }
-    },
-    "B30 Upper Glucose Limit" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "B30 Zucker-Obergrenze"
-          }
-        }
-      }
-    },
-    "B30 stops at or above this glucose." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "B30 stoppt ab diesem Zuckerwert."
-          }
-        }
-      }
-    },
-    "Default: 130 mg/dL (7.2 mmol/L)" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 130 mg/dl (7,2 mmol/l)"
-          }
-        }
-      }
-    },
-    "B30 Upper Delta" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "B30 oberes Delta"
-          }
-        }
-      }
-    },
-    "B30 stops when glucose rises faster per 5 minutes." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "B30 stoppt, wenn der Zucker pro 5 Minuten schneller steigt."
-          }
-        }
-      }
-    },
-    "Default: 8 mg/dL (0.4 mmol/L)" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 8 mg/dl (0,4 mmol/l)"
-          }
-        }
-      }
-    },
-    "B30 Basal Factor" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "B30 Basalfaktor"
-          }
-        }
-      }
-    },
-    "Current basal × this factor, at most the max safe basal." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktuelle Basal × diesem Faktor, höchstens die maximale sichere Basal."
-          }
-        }
-      }
-    },
-    "Default: 5" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 5"
-          }
-        }
-      }
-    },
-    "autoISF is on. Choosing a Dynamic ISF formula turns autoISF off." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF ist an. Wenn du eine Formel für den dynamischen ISF wählst, wird autoISF ausgeschaltet."
-          }
-        }
-      }
-    },
-    "autoISF raises the ISF by %d percent" : {
-      "comment" : "Accessibility: autoISF",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF hebt den ISF um %d Prozent an"
-          }
-        }
-      }
-    },
-    "autoISF lowers the ISF by %d percent" : {
-      "comment" : "Accessibility: autoISF",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF senkt den ISF um %d Prozent ab"
-          }
-        }
-      }
-    },
-    "autoISF leaves the ISF unchanged" : {
-      "comment" : "Accessibility: autoISF",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF lässt den ISF unverändert"
-          }
-        }
-      }
-    },
-    "autoISF" : {
-
-    },
-    "Set Values" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Werte setzen"
-          }
-        }
-      }
-    },
-    "FCL Starting Values Moderate" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "FCL-Startwerte Moderat"
-          }
-        }
-      }
-    },
-    "FCL Starting Values Aggressive" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "FCL-Startwerte Aggressiv"
-          }
-        }
-      }
-    },
-    "Acceleration 0.05 · Brake 0.025 · Post-meal 0.005 · SMB ratio 60 % · iobTH 50 % · SMB size × 2" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Beschleunigung 0,05 · Abbremsen 0,025 · Nach dem Essen 0,005 · SMB-Anteil 60 % · iobTH 50 % · SMB-Größe × 2"
-          }
-        }
-      }
-    },
-    "Acceleration 0.2 · Brake 0.1 · Post-meal 0.02 · SMB ratio 70 % · iobTH 60 % · SMB size × 2.5" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Beschleunigung 0,2 · Abbremsen 0,1 · Nach dem Essen 0,02 · SMB-Anteil 70 % · iobTH 60 % · SMB-Größe × 2,5"
-          }
-        }
-      }
-    },
-    "Both: autoISF max 2.0 / min 0.3, duration 0.2, glucose-level weights 0, even/odd target on, SMB always and with high target on, UAM on, 120 SMB/UAM minutes, SMB every 3 min, autosens 1.0 (off), high target raises sensitivity on." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Beide: autoISF Max 2,0 / Min 0,3, Dauer 0,2, Gewichte über/unter dem Ziel 0, gerades/ungerades Ziel an, SMB immer und mit hohem Ziel an, UAM an, 120 SMB/UAM-Minuten, SMB alle 3 min, Autosens 1,0 (aus), hohes Ziel erhöht Empfindlichkeit an."
-          }
-        }
-      }
-    },
-    "Default: 0" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 0"
-          }
-        }
-      }
-    },
-    "Default: 0.005" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 0,005"
-          }
-        }
-      }
-    },
-    "Default: 0.2" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 0,2"
-          }
-        }
-      }
-    },
-    "Default: 0.05" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 0,05"
-          }
-        }
-      }
-    },
-    "Default: 0.025" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 0,025"
-          }
-        }
-      }
-    },
-    "aISF" : {
-
-    },
-    "autoISF Standard" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF Standard"
-          }
-        }
-      }
-    },
-    "Value Sets" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wertesätze"
-          }
-        }
-      }
-    },
-    "OpenTrio defaults: autoISF max 1.5 / min 0.7, weights above/below target 0, post-meal 0.005, duration 0.2, acceleration 0.05, brake 0.025, iobTH 100 % (off), SMB size × 1, even/odd target off, B30 off" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OpenTrio-Standardwerte: autoISF Max 1,5 / Min 0,7, Gewichte über/unter dem Ziel 0, nach dem Essen 0,005, Dauer 0,2, Beschleunigung 0,05, Abbremsen 0,025, iobTH 100 % (aus), SMB-Größe × 1, gerades/ungerades Ziel aus, B30 aus"
-          }
-        }
-      }
-    },
-    "Also back to the defaults: SMB delivery ratio 50 %, SMB always and with high target off, UAM off, 30 SMB/UAM minutes, SMB every 3 min, autosens 0.7–1.2, high target raises sensitivity off. autoISF stays on; Max IOB and the safety multipliers stay as they are." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ebenfalls zurück auf Standard: SMB-Abgabeanteil 50 %, SMB immer und mit hohem Ziel aus, UAM aus, 30 SMB/UAM-Minuten, SMB alle 3 min, Autosens 0,7–1,2, hohes Ziel erhöht Empfindlichkeit aus. autoISF bleibt an; Max IOB und die Safety Multiplier bleiben unverändert."
-          }
-        }
-      }
-    },
-    "autoISF Standard restores the values of a fresh OpenTrio installation. The FCL sets come from the FCL e-book (sections 2 and 4): Moderate uses its starting values for the weights, Aggressive the values it reports from experienced users. They also set SMB, UAM, SMB minutes and autosens. Max IOB and the safety multipliers stay as they are. Starting values only: tune them to your own data." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF Standard stellt die Werte einer frischen OpenTrio-Installation wieder her. Die FCL-Sätze stammen aus dem FCL-E-Book (Kapitel 2 und 4): Moderat nutzt dessen Startwerte für die Gewichte, Aggressiv die Werte, die es von erfahrenen Nutzern nennt. Sie setzen auch SMB, UAM, SMB-Minuten und Autosens. Max IOB und die Safety Multiplier bleiben unverändert. Nur Startwerte: stimme sie auf deine eigenen Daten ab."
-          }
-        }
-      }
-    },
-    "%@ active" : {
-      "comment" : "Accessibility: FCL badge",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ aktiv"
-          }
-        }
-      }
-    },
-    "%@ active, adjusted" : {
-      "comment" : "Accessibility: FCL badge",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ aktiv, angepasst"
-          }
-        }
-      }
-    },
-    "Save Profile" : {
-      "comment" : "Profile snapshot alert title",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Profil speichern"
-          }
-        }
-      }
-    },
-    "Saves the basal rates, ISF and carb ratios in use." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Speichert die aktuellen Basalraten, ISF und Kohlenhydratfaktoren."
-          }
-        }
-      }
-    },
-    "Saved Profiles" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gespeicherte Profile"
-          }
-        }
-      }
-    },
-    "Saved as \"%@\"" : {
-      "comment" : "Profile snapshot: current is saved",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gespeichert als „%@“"
-          }
-        }
-      }
-    },
-    "Save Current Profile" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktuelles Profil speichern"
-          }
-        }
-      }
-    },
-    "Set basal rates, ISF and carb ratios first." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lege zuerst Basalraten, ISF und Kohlenhydratfaktoren fest."
-          }
-        }
-      }
-    },
-    "Profile in Use" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktuelles Profil"
-          }
-        }
-      }
-    },
-    "No saved profiles yet." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Noch keine gespeicherten Profile."
-          }
-        }
-      }
-    },
-    "auto" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "auto"
-          }
-        }
-      }
-    },
-    "in use" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "aktiv"
-          }
-        }
-      }
-    },
-    "Restoring sends the basal rates to the pump first and only then takes over ISF and carb ratios. Before that, the profile in use is saved as \"Before Restore\" and a settings backup is made. Glucose targets and all other settings stay as they are." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Beim Wiederherstellen werden zuerst die Basalraten an die Pumpe gesendet und erst danach ISF und Kohlenhydratfaktoren übernommen. Vorher wird das aktuelle Profil als „Vor Wiederherstellung“ gespeichert und ein Einstellungs-Backup angelegt. Zielwerte und alle anderen Einstellungen bleiben unverändert."
-          }
-        }
-      }
-    },
-    "Basal %@ U/day" : {
-      "comment" : "Profile summary",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Basal %@ IE/Tag"
-          }
-        }
-      }
-    },
-    "ISF %@" : {
-      "comment" : "Profile summary",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ISF %@"
-          }
-        }
-      }
-    },
-    "CR %@ g/U" : {
-      "comment" : "Profile summary",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "KH-Faktor %@ g/IE"
-          }
-        }
-      }
-    },
-    "Same as the profile in use" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gleich wie das aktuelle Profil"
-          }
-        }
-      }
-    },
-    "Restore This Profile" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dieses Profil wiederherstellen"
-          }
-        }
-      }
-    },
-    "Rename" : {
-      "comment" : "Profile snapshot rename",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Umbenennen"
-          }
-        }
-      }
-    },
-    "Restore \"%@\"?" : {
-      "comment" : "Profile snapshot restore title",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "„%@“ wiederherstellen?"
-          }
-        }
-      }
-    },
-    "Restore Profile" : {
-      "comment" : "Profile snapshot restore button",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Profil wiederherstellen"
-          }
-        }
-      }
-    },
-    "The basal rates are sent to the pump, ISF and carb ratios are replaced. The profile in use is saved as \"Before Restore\" first." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Die Basalraten werden an die Pumpe gesendet, ISF und Kohlenhydratfaktoren werden ersetzt. Das aktuelle Profil wird vorher als „Vor Wiederherstellung“ gespeichert."
-          }
-        }
-      }
-    },
-    "This profile no longer exists." : {
-      "comment" : "Profile snapshot error",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dieses Profil gibt es nicht mehr."
-          }
-        }
-      }
-    },
-    "Differs from the profile in use: %@" : {
-      "comment" : "Profile snapshot comparison",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abweichend vom aktuellen Profil: %@"
-          }
-        }
-      }
-    },
-    "now %@" : {
-      "comment" : "Profile snapshot: value in use",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "aktuell %@"
-          }
-        }
-      }
-    },
-    "not in use" : {
-      "comment" : "Profile snapshot: time not in the profile in use",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "nicht aktiv"
-          }
-        }
-      }
-    },
-    "Profile Saved" : {
-      "comment" : "Profile snapshot alert title",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Profil gespeichert"
-          }
-        }
-      }
-    },
-    "\"%@\" was saved." : {
-      "comment" : "Profile snapshot alert",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "„%@“ wurde gespeichert."
-          }
-        }
-      }
-    },
-    "Profile Not Saved" : {
-      "comment" : "Profile snapshot alert title",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Profil nicht gespeichert"
-          }
-        }
-      }
-    },
-    "Profile Restored" : {
-      "comment" : "Profile snapshot alert title",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Profil wiederhergestellt"
-          }
-        }
-      }
-    },
-    "Basal rates, ISF and carb ratios of \"%@\" are active again. The basal rates were sent to the pump. The previous profile is listed as \"Before Restore\"." : {
-      "comment" : "Profile snapshot alert",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Basalraten, ISF und Kohlenhydratfaktoren von „%@“ sind wieder aktiv. Die Basalraten wurden an die Pumpe gesendet. Das vorherige Profil steht als „Vor Wiederherstellung“ in der Liste."
-          }
-        }
-      }
-    },
-    "Basal rates, ISF and carb ratios must all be set before the profile can be saved." : {
-      "comment" : "Profile snapshot error",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Basalraten, ISF und Kohlenhydratfaktoren müssen festgelegt sein, bevor das Profil gespeichert werden kann."
-          }
-        }
-      }
-    },
-    "Before Restore" : {
-      "comment" : "Name of the profile saved before restoring another",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vor Wiederherstellung"
-          }
-        }
-      }
-    },
-    "Save basal rates, ISF and carb ratios before changing them, to go back if needed." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Speichere Basalraten, ISF und Kohlenhydratfaktoren, bevor du sie änderst, um bei Bedarf zurückzukehren."
-          }
-        }
-      }
-    },
-    "All Day" : {
-      "comment" : "Tuning ISF row",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ganzer Tag"
-          }
-        }
-      }
-    },
-    "Change %@?" : {
-      "comment" : "Tuning confirmation",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ ändern?"
-          }
-        }
-      }
-    },
-    "Change one thing at a time if you can, and watch the effect for a few days." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ändere möglichst nur eine Sache auf einmal und beobachte die Wirkung ein paar Tage lang."
-          }
-        }
-      }
-    },
-    "Evening (16–5)" : {
-      "comment" : "Tuning meal time",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abend (16–5)"
-          }
-        }
-      }
-    },
-    "Midday (11–16)" : {
-      "comment" : "Tuning meal time",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mittag (11–16)"
-          }
-        }
-      }
-    },
-    "Morning (5–11)" : {
-      "comment" : "Tuning meal time",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Morgen (5–11)"
-          }
-        }
-      }
-    },
-    "From meals of at least 20 g without further carbs in the 4 hours after: carbs divided by the insulin the meal needed." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aus Mahlzeiten ab 20 g ohne weitere KH in den 4 Stunden danach: Kohlenhydrate geteilt durch das Insulin, das die Mahlzeit gebraucht hat."
-          }
-        }
-      }
-    },
-    "From the last %lld days of glucose, insulin and carbs. A time block needs data on at least %lld days." : {
-      "comment" : "Tuning intro",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aus Glukose, Insulin und KH der letzten %lld Tage. Ein Zeitblock braucht Daten an mindestens %lld Tagen."
-          }
-        }
-      }
-    },
-    "From times without carbs and meal boluses." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aus Zeiten ohne KH und ohne Mahlzeitenbolus."
-          }
-        }
-      }
-    },
-    "From times without carbs in which extra insulin brought high glucose down. One factor for the whole day." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aus Zeiten ohne KH, in denen zusätzliches Insulin einen hohen Wert gesenkt hat. Ein Faktor für den ganzen Tag."
-          }
-        }
-      }
-    },
-    "Glucose often stays high for long after meals." : {
-      "comment" : "Tuning verdict",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Die Glukose bleibt nach Mahlzeiten oft lange hoch."
-          }
-        }
-      }
-    },
-    "High peaks: %lld · late lows: %lld · long highs: %lld" : {
-      "comment" : "Tuning meals",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hohe Spitzen: %lld · späte Hypos: %lld · lange Hochs: %lld"
-          }
-        }
-      }
-    },
-    "In the order of the FCL e-book: first acceleration, then post-meal, brake and duration. One step of 15–20 % at a time; give each step a few days." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "In der Reihenfolge des FCL-E-Books: zuerst Beschleunigung, dann Nach-Mahlzeit, Bremse und Dauer. Jeweils ein Schritt von 15–20 %; jedem Schritt ein paar Tage geben."
-          }
-        }
-      }
-    },
-    "Insulin Sensitivity (ISF)" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Insulinempfindlichkeit (ISF)"
-          }
-        }
-      }
-    },
-    "Like autotune: what glucose did beyond the effect of the insulin shows where the profile is off. Suggestions go half way to the measured value and at most 20 % per step." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wie Autotune: Was die Glukose über die Wirkung des Insulins hinaus getan hat, zeigt, wo das Profil nicht passt. Vorschläge gehen den halben Weg zum gemessenen Wert und höchstens 20 % pro Schritt."
-          }
-        }
-      }
-    },
-    "Meals look fine: no change needed." : {
-      "comment" : "Tuning verdict",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Die Mahlzeiten sehen gut aus: keine Änderung nötig."
-          }
-        }
-      }
-    },
-    "Meals peak high without later lows: autoISF can act more strongly." : {
-      "comment" : "Tuning verdict",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mahlzeiten steigen hoch an ohne spätere Hypos: autoISF kann stärker wirken."
-          }
-        }
-      }
-    },
-    "Profile: %lld suggestions" : {
-      "comment" : "Tuning summary",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Profil: %lld Vorschläge"
-          }
-        }
-      }
-    },
-    "Profile: no change suggested" : {
-      "comment" : "Tuning summary",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Profil: keine Änderung vorgeschlagen"
-          }
-        }
-      }
-    },
-    "Settings Suggestions" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Einstellungsvorschläge"
-          }
-        }
-      }
-    },
-    "Several meals end in a low: autoISF acts too strongly." : {
-      "comment" : "Tuning verdict",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mehrere Mahlzeiten enden in einer Hypo: autoISF wirkt zu stark."
-          }
-        }
-      }
-    },
-    "Suggested Profile" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vorgeschlagenes Profil"
-          }
-        }
-      }
-    },
-    "Suggestion" : {
-      "comment" : "Name of a suggested profile",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vorschlag"
-          }
-        }
-      }
-    },
-    "Suggestion Active" : {
-      "comment" : "Tuning suggestion alert title",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vorschlag aktiv"
-          }
-        }
-      }
-    },
-    "Suggestions only, calculated from your data with fixed rules (no AI). Overrides and temporary targets are left out. Sport, illness or unusual days can mislead them: check before you use them and talk to your diabetes team." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nur Vorschläge, aus deinen Daten mit festen Regeln berechnet (keine KI). Overrides und temporäre Ziele bleiben außen vor. Sport, Krankheit oder ungewöhnliche Tage können sie verfälschen: Prüfe sie vor der Übernahme und sprich mit deinem Diabetesteam."
-          }
-        }
-      }
-    },
-    "The suggested profile is active and saved as \"%@\". Your previous profile is listed as \"Before Restore\" under Saved Profiles." : {
-      "comment" : "Tuning suggestion alert",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Das vorgeschlagene Profil ist aktiv und als „%@“ gespeichert. Dein bisheriges Profil steht als „Vor Wiederherstellung“ unter Gespeicherte Profile."
-          }
-        }
-      }
-    },
-    "Too few meals to judge yet." : {
-      "comment" : "Tuning verdict",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Noch zu wenige Mahlzeiten für eine Beurteilung."
-          }
-        }
-      }
-    },
-    "Use Suggested Profile" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vorschlag als Profil übernehmen"
-          }
-        }
-      }
-    },
-    "Use This Weight" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gewicht übernehmen"
-          }
-        }
-      }
-    },
-    "Use the suggested profile?" : {
-      "comment" : "Tuning confirmation",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vorgeschlagenes Profil übernehmen?"
-          }
-        }
-      }
-    },
-    "Watch the next meals for a few days before the next step." : {
-      "comment" : "Tuning suggestion alert",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Beobachte die nächsten Mahlzeiten ein paar Tage, bevor du den nächsten Schritt machst."
-          }
-        }
-      }
-    },
-    "Weight Changed" : {
-      "comment" : "Tuning suggestion alert title",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gewicht geändert"
-          }
-        }
-      }
-    },
-    "Your profile in use is saved first and can be restored under Therapy → Saved Profiles. The basal rates are sent to the pump." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dein aktuelles Profil wird vorher gespeichert und lässt sich unter Therapie → Gespeicherte Profile wiederherstellen. Die Basalraten werden an die Pumpe gesendet."
-          }
-        }
-      }
-    },
-    "%lld meals, %lld without carb entry" : {
-      "comment" : "Tuning meals",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld Mahlzeiten, %lld ohne KH-Eintrag"
-          }
-        }
-      }
-    },
-    "autoISF Weights" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF-Gewichte"
-          }
-        }
-      }
-    },
-    "autoISF often reaches autoISF Max: a higher weight would not add more. Check autoISF Max first." : {
-      "comment" : "Tuning verdict",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF erreicht oft autoISF Max: Ein höheres Gewicht brächte nichts mehr. Prüfe zuerst autoISF Max."
-          }
-        }
-      }
-    },
-    "autoISF: next step" : {
-      "comment" : "Tuning summary",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF: nächster Schritt"
-          }
-        }
-      }
-    },
-    "autoISF: no change" : {
-      "comment" : "Tuning summary",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF: keine Änderung"
-          }
-        }
-      }
-    },
-    "fits" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "passt"
-          }
-        }
-      }
-    },
-    "less insulin" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "weniger Insulin"
-          }
-        }
-      }
-    },
-    "more insulin" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "mehr Insulin"
-          }
-        }
-      }
-    },
-    "After Workout" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nach dem Workout"
-          }
-        }
-      }
-    },
-    "Apple Health is not available on this watch." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apple Health ist auf dieser Watch nicht verfügbar."
-          }
-        }
-      }
-    },
-    "Budget in Hours of Basal" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Budget in Stunden Basal"
-          }
-        }
-      }
-    },
-    "Caps the extra insulin autoISF gives beyond plain oref in 3 hours." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Begrenzt das Zusatzinsulin, das autoISF in 3 Stunden über reines oref hinaus gibt."
-          }
-        }
-      }
-    },
-    "Cycling" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Radfahren"
-          }
-        }
-      }
-    },
-    "Default: 3 hours" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 3 Stunden"
-          }
-        }
-      }
-    },
-    "Default: 35 mg/dL (1.9 mmol/L) per hour" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Standard: 35 mg/dL (1,9 mmol/L) pro Stunde"
-          }
-        }
-      }
-    },
-    "Different amount of carbs today (%@ g): compare with the recommendation." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Heute andere KH-Menge (%@ g): mit der Empfehlung vergleichen."
-          }
-        }
-      }
-    },
-    "During Workout" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Während des Workouts"
-          }
-        }
-      }
-    },
-    "End Workout" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Workout beenden"
-          }
-        }
-      }
-    },
-    "Every loop OpenTrio also calculates what plain oref, without autoISF, would do, and keeps a record of both. The difference over the last 3 hours is the extra insulin autoISF gave, B30 included." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bei jedem Loop berechnet OpenTrio zusätzlich, was reines oref ohne autoISF tun würde, und protokolliert beides. Die Differenz der letzten 3 Stunden ist das Zusatzinsulin, das autoISF gegeben hat, B30 eingeschlossen."
-          }
-        }
-      }
-    },
-    "Every loop compares how fast glucose falls with what the insulin on board explains (the BGI in the loop status). When glucose falls faster than that by more than the limit below, over the last 5 minutes and over about 15 minutes, OpenTrio sets a zero temp basal for 30 minutes and gives no SMB." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jeder Loop vergleicht, wie schnell die Glukose fällt, mit dem, was das aktive Insulin erklärt (BGI im Loop-Status). Fällt sie über die letzten 5 und etwa 15 Minuten um mehr als die Grenze unten schneller, setzt OpenTrio für 30 Minuten eine Null-Basalrate und gibt keinen SMB."
-          }
-        }
-      }
-    },
-    "Falling Guard" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abfall-Wächter"
-          }
-        }
-      }
-    },
-    "Falling Guard Limit" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Grenze Abfall-Wächter"
-          }
-        }
-      }
-    },
-    "Hiking" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wandern"
-          }
-        }
-      }
-    },
-    "How it went is unclear (next meal too soon or no glucose data)." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verlauf danach unklar (nächste Mahlzeit zu früh oder keine Glukosedaten)."
-          }
-        }
-      }
-    },
-    "Last Time" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Letztes Mal"
-          }
-        }
-      }
-    },
-    "Lower values limit autoISF more; FCL users with large meals may need more." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Niedrigere Werte begrenzen autoISF stärker; im FCL mit großen Mahlzeiten kann mehr nötig sein."
-          }
-        }
-      }
-    },
-    "Lower values stop insulin earlier and more often; higher values only on a steep, unexplained fall." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Niedrigere Werte stoppen Insulin früher und öfter; höhere nur bei einem steilen, unerklärten Abfall."
-          }
-        }
-      }
-    },
-    "Running" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Laufen"
-          }
-        }
-      }
-    },
-    "Start a workout in OpenTrio on the watch (override button → Workout). OpenTrio then starts the override chosen for the workout, and when it ends the one for afterwards, e.g. a preset with 80 % for 2 hours. Without one, the workout override is stopped. Create the presets under Adjustments first." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Starte ein Workout in OpenTrio auf der Watch (Override-Knopf → Workout). OpenTrio startet dann den Override für das Workout und an dessen Ende den für danach, z. B. eine Vorlage mit 80 % für 2 Stunden. Ohne Vorlage für danach wird der Workout-Override beendet. Lege die Vorlagen vorher unter Anpassungen an."
-          }
-        }
-      }
-    },
-    "Starts the workout override set in OpenTrio on the iPhone; ending it starts the one for afterwards." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Startet den Workout-Override aus OpenTrio auf dem iPhone; beim Beenden den für danach."
-          }
-        }
-      }
-    },
-    "Stop insulin when glucose falls much faster than the insulin explains." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Insulin stoppen, wenn die Glukose viel schneller fällt, als das Insulin erklärt."
-          }
-        }
-      }
-    },
-    "Strength Training" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Krafttraining"
-          }
-        }
-      }
-    },
-    "The budget is this many hours of your highest scheduled basal rate. With a highest rate of 1 U/h and 3 hours, autoISF may give up to 3 U more than plain oref within 3 hours." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Das Budget sind so viele Stunden deiner höchsten Basalrate. Bei höchstens 1 IE/h und 3 Stunden darf autoISF in 3 Stunden bis zu 3 IE mehr geben als reines oref."
-          }
-        }
-      }
-    },
-    "The idea comes from GlucOS (UC Davis), where it is called the biological invariant. Not active in Basal Testing." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Die Idee stammt aus GlucOS (UC Davis), dort „biological invariant“. Im Basaltest nicht aktiv."
-          }
-        }
-      }
-    },
-    "The idea comes from GlucOS (UC Davis), which runs its machine-learning dosing within such a budget." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Die Idee stammt aus GlucOS (UC Davis), das seine Machine-Learning-Dosierung in einem solchen Budget laufen lässt."
-          }
-        }
-      }
-    },
-    "The workout could not be started." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Das Workout konnte nicht gestartet werden."
-          }
-        }
-      }
-    },
-    "Then a low (%@): one step (%@ U) less." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Danach eine Hypo (%@): einen Schritt (%@ IE) weniger."
-          }
-        }
-      }
-    },
-    "Then a rise of +%@: one step (%@ U) more." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Danach ein Anstieg um +%@: einen Schritt (%@ IE) mehr."
-          }
-        }
-      }
-    },
-    "Then in range (peak +%@): same bolus." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Danach im Zielbereich (Spitze +%@): gleicher Bolus."
-          }
-        }
-      }
-    },
-    "This catches what the forecasts do not know about: exercise without an override, insulin delivered twice, an ISF that is too weak. It acts before a low is predicted; the low glucose suspend works as before." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Das fängt ab, was die Vorhersagen nicht kennen: Sport ohne Override, doppelt abgegebenes Insulin, einen zu schwachen ISF. Er greift, bevor eine Hypo vorhergesagt wird; die Abschaltung bei niedriger Glukose arbeitet wie bisher."
-          }
-        }
-      }
-    },
-    "Unexplained fall per hour that stops insulin." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Unerklärter Abfall pro Stunde, der das Insulin stoppt."
-          }
-        }
-      }
-    },
-    "Use bolus from last time, %@ units" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bolus vom letzten Mal übernehmen, %@ Einheiten"
-          }
-        }
-      }
-    },
-    "Walking" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gehen"
-          }
-        }
-      }
-    },
-    "When a loop would take that above the budget, it doses as plain oref instead. Loops in which autoISF gave less count against the tally. The loop status shows the tally, e.g. \"aISF budget 1.2/3U\", and \": oref\" when the budget was used up." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Würde ein Loop das Budget überschreiten, dosiert er stattdessen wie reines oref. Loops, in denen autoISF weniger gab, werden gegengerechnet. Der Loop-Status zeigt den Stand, z. B. „aISF budget 1.2/3U“, und „: oref“, wenn das Budget aufgebraucht war."
-          }
-        }
-      }
-    },
-    "Workout" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Workout"
-          }
-        }
-      }
-    },
-    "Workout ended: Override \"%@\" started." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Workout beendet: Override „%@“ gestartet."
-          }
-        }
-      }
-    },
-    "Workout ended: Override stopped." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Workout beendet: Override gestoppt."
-          }
-        }
-      }
-    },
-    "Workout: Override \"%@\" started." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Workout: Override „%@“ gestartet."
-          }
-        }
-      }
-    },
-    "Workout: the override could not be changed." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Workout: Der Override konnte nicht geändert werden."
-          }
-        }
-      }
-    },
-    "%@ U extra within 3 hours, from your highest basal rate." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ IE extra in 3 Stunden, aus deiner höchsten Basalrate."
-          }
-        }
-      }
-    },
-    "%@: %@ U meal bolus for %@ g" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@: %@ IE Mahlzeitenbolus für %@ g"
-          }
-        }
-      }
-    },
-    "%@: %@ g without a meal bolus" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@: %@ g ohne Mahlzeitenbolus"
-          }
-        }
-      }
-    },
-    "autoISF Insulin Budget" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "autoISF-Insulinbudget"
-          }
-        }
-      }
-    },
-    "%@ → %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$@ → %2$@"
           }
         }
       }
