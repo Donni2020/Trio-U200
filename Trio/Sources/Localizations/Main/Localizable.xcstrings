@@ -360507,6 +360507,136 @@
           }
         }
       }
+    },
+    "+10 % means 10 % more insulin: basal rates × 1.10, ISF and carb ratios ÷ 1.10. −10 % means less insulin." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+10 % bedeutet 10 % mehr Insulin: Basalraten × 1,10, ISF und KH-Faktoren ÷ 1,10. −10 % bedeutet weniger Insulin."
+          }
+        }
+      }
+    },
+    "Above the maximum basal rate of %@ U/h: %@ U/h. Lower the percentage or raise Max Basal Rate under Pump Settings first." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über der maximalen Basalrate von %@ IE/h: %@ IE/h. Verringere den Prozentwert oder erhöhe zuerst die maximale Basalrate unter Pumpeneinstellungen."
+          }
+        }
+      }
+    },
+    "Adjust by Percentage" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prozentual anpassen"
+          }
+        }
+      }
+    },
+    "At this percentage no value changes after rounding." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bei diesem Prozentwert ändert sich nach dem Runden kein Wert."
+          }
+        }
+      }
+    },
+    "Basal per Day" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basal pro Tag"
+          }
+        }
+      }
+    },
+    "Change" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ändern"
+          }
+        }
+      }
+    },
+    "Profile Adjusted" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil angepasst"
+          }
+        }
+      }
+    },
+    "Profile %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil %@"
+          }
+        }
+      }
+    },
+    "Use Adjusted Profile" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angepasstes Profil übernehmen"
+          }
+        }
+      }
+    },
+    "Use the profile with %@ insulin?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil mit %@ Insulin übernehmen?"
+          }
+        }
+      }
+    },
+    "Useful for a lasting change such as illness, more or less exercise over weeks, or hormonal phases. For a few hours an override is the better choice. Start times stay the same; values are rounded to what the pump and Trio can set." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gedacht für länger anhaltende Änderungen wie Krankheit, über Wochen mehr oder weniger Bewegung oder hormonelle Phasen. Für ein paar Stunden ist ein Override die bessere Wahl. Die Startzeiten bleiben gleich; die Werte werden auf das gerundet, was Pumpe und Trio einstellen können."
+          }
+        }
+      }
+    },
+    "\"%@\" is active and saved. The basal rates were sent to the pump. The previous profile is listed as \"Before Restore\"." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ ist aktiv und gespeichert. Die Basalraten wurden an die Pumpe gesendet. Das bisherige Profil steht als „Vor Wiederherstellung“ in der Liste."
+          }
+        }
+      }
+    },
+    "unchanged" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "unverändert"
+          }
+        }
+      }
     }
   },
   "version" : "1.1"

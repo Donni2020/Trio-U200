@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		4E429DDA1EEC676F3F9ED460 /* ProfileSnapshotScalingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 811194B06F2754D21DCC27AC /* ProfileSnapshotScalingTests.swift */; };
+		99E7E93E482A2CF0B68FA84A /* ProfileScaleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D4B2E36DB52DFE4B053447 /* ProfileScaleView.swift */; };
+		87F577F4A91BC6AA11B84FDF /* ProfileSnapshot+Scaling.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D9A511739D176BB266C5A9 /* ProfileSnapshot+Scaling.swift */; };
 		02C884F869321104B6EF1D91 /* DynamicISFBadgeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A42A5F232AA95699F55B57E /* DynamicISFBadgeTests.swift */; };
 		03B15F4B3077CD4B00DFEBE4 /* SyaiKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 03B15F4A3077CD4B00DFEBE4 /* SyaiKit.framework */; };
 		03B15F4D3077CD5400DFEBE4 /* SyaiKitUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 03B15F4C3077CD5400DFEBE4 /* SyaiKitUI.framework */; };
@@ -1301,6 +1304,9 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		811194B06F2754D21DCC27AC /* ProfileSnapshotScalingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProfileSnapshotScalingTests.swift"; sourceTree = "<group>"; };
+		00D4B2E36DB52DFE4B053447 /* ProfileScaleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProfileScaleView.swift"; sourceTree = "<group>"; };
+		C4D9A511739D176BB266C5A9 /* ProfileSnapshot+Scaling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProfileSnapshot+Scaling.swift"; sourceTree = "<group>"; };
 		03B15F4A3077CD4B00DFEBE4 /* SyaiKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SyaiKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		03B15F4C3077CD5400DFEBE4 /* SyaiKitUI.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SyaiKitUI.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		0480CC863D1BBC71668F34B3 /* TrioRemoteControl+MealMutation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TrioRemoteControl+MealMutation.swift"; sourceTree = "<group>"; };
@@ -2592,6 +2598,7 @@
 		071502866086B48FD335EC3B /* View */ = {
 			isa = PBXGroup;
 			children = (
+				00D4B2E36DB52DFE4B053447 /* ProfileScaleView.swift */,
 				F270D368F1ABDFD64833382A /* ProfileSnapshotsRootView.swift */,
 			);
 			path = View;
@@ -3477,6 +3484,7 @@
 		388E5A5925B6F0250019842D /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				C4D9A511739D176BB266C5A9 /* ProfileSnapshot+Scaling.swift */,
 				C288B3E4284A81B65A23EB43 /* MealRecall.swift */,
 				87087C2E192EBA379F54B9B2 /* TuningAnalysis+TherapyReport.swift */,
 				F5BE81AA58A873D37D699BE3 /* TuningAnalysis+Profile.swift */,
@@ -3745,6 +3753,7 @@
 		38FCF3EE25E9028E0078B0D1 /* TrioTests */ = {
 			isa = PBXGroup;
 			children = (
+				811194B06F2754D21DCC27AC /* ProfileSnapshotScalingTests.swift */,
 				6894D246765DED0489C91949 /* MealRecallTests.swift */,
 				AB969E8CAFE6F6644D62A610 /* TuningAnalysisTests.swift */,
 				C97409C1262F94BA67E67193 /* ProfileSnapshotTests.swift */,
@@ -6007,6 +6016,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				99E7E93E482A2CF0B68FA84A /* ProfileScaleView.swift in Sources */,
+				87F577F4A91BC6AA11B84FDF /* ProfileSnapshot+Scaling.swift in Sources */,
 				27F340336162599B4AD989AE /* MealRecallRow.swift in Sources */,
 				4F4C427BAB62A7D923347A70 /* MealRecallDataSource.swift in Sources */,
 				6E25C4B4F92BAC0DEC210970 /* MealRecall.swift in Sources */,
@@ -6830,6 +6841,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4E429DDA1EEC676F3F9ED460 /* ProfileSnapshotScalingTests.swift in Sources */,
 				D0FB2CEFC9E707D6E86F857F /* MealRecallTests.swift in Sources */,
 				E258DC2F8CBA901EA97551C1 /* AutoISFBudgetTests.swift in Sources */,
 				7937EC6A14FD4034CCBC1138 /* FallingGuardTests.swift in Sources */,
