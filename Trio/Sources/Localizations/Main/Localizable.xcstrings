@@ -360637,6 +360637,56 @@
           }
         }
       }
+    },
+    "Whole Meal" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ganze Mahlzeit"
+          }
+        }
+      }
+    },
+    "Back to the Estimate" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurück zur Schätzung"
+          }
+        }
+      }
+    },
+    "Adjust" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anpassen"
+          }
+        }
+      }
+    },
+    "For a smaller or larger portion than on the photo, or when you leave something. Single foods can be changed below; 0 % leaves a food out." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für eine kleinere oder größere Portion als auf dem Foto oder wenn du etwas übrig lässt. Einzelne Speisen lassen sich darunter ändern; 0 % lässt eine Speise weg."
+          }
+        }
+      }
+    },
+    "Adjusted. As estimated: carbs %@, fat %@, protein %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angepasst. Laut Schätzung: KH %@, Fett %@, Eiweiß %@."
+          }
+        }
+      }
     }
   },
   "version" : "1.1"
